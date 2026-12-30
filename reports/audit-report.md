@@ -1,7 +1,7 @@
 # Loon Plugins Security Audit Report
 
-- **Generated at (UTC):** `2026-12-30T07:15:57+00:00`
-- **Plugins audited:** 9
+- **Generated at (UTC):** `2026-12-30T07:45:39+00:00`
+- **Plugins audited:** 17
 - **Unrewritten upstream script/mock URLs:** 0
 - **Potential secret leaks:** 0
 
@@ -9,17 +9,36 @@
 
 | Plugin ID | Risk | Assets | Size | Net Matches | Dynamic Exec | Storage | CORS `*` | MITM Hosts | Flags |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :---: | :--- | :--- |
+| `12306-adblock` | `low` | 1 | 4,535 B | 0 | 0 | 0 | no | `mobile.12306.cn` | OK |
 | `bilibili-adblock` | `low` | 3 | 1,312,261 B | 3 | 0 | 16 | no | `biliverse.github.io`, `manga.bilibili.com`, `api.live.bilibili.com`, `api.vc.bilibili.com` (+9) | OK |
 | `biliverse-enhanced` | `low` | 8 | 507,923 B | 4 | 0 | 27 | no | `biliverse.github.io`, `app.bilibili.com`, `app.biliapi.net`, `grpc.biliapi.net` | OK |
 | `boxjs` | `high` | 1 | 114,244 B | 4 | 1 | 4 | YES | `boxjs.com`, `boxjs.net`, `*.boxjs.com`, `*.boxjs.net` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage; WARN: dynamic exec (1 match(es)) |
 | `dualsubs-youtube` | `low` | 6 | 403,480 B | 9 | 0 | 43 | no | `dualsubs.github.io`, `www.youtube.com`, `m.youtube.com`, `tv.youtube.com` (+4) | WARN: invisible chars (U+200B) |
+| `google-redirect` | `low` | 0 | 0 B | 0 | 0 | 0 | no | `www.google.cn`, `www.g.cn` | OK |
+| `iringo-weatherkit` | `low` | 2 | 726,222 B | 6 | 0 | 16 | YES | `weatherkit.apple.com` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage |
+| `jd-adblock` | `low` | 1 | 6,421 B | 0 | 0 | 0 | no | `api.m.jd.com`, `*.jddebug.com`, `bdsp-x.jd.com`, `dsp-x.jd.com` (+3) | OK |
+| `loonkit-diagnostics` | `low` | 3 | 33,707 B | 6 | 0 | 0 | no | - | OK |
 | `net-lsp-x` | `low` | 1 | 63,873 B | 4 | 0 | 4 | YES | `net-lsp-x.com` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage |
+| `prevent-dns-leaks` | `low` | 0 | 0 B | 0 | 0 | 0 | no | - | OK |
 | `script-hub` | `medium` | 4 | 540,998 B | 22 | 15 | 23 | YES | `script.hub`, `*.script.hub` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage; WARN: dynamic exec (15 match(es)) |
+| `smzdm-adblock` | `low` | 1 | 4,870 B | 0 | 0 | 0 | no | `haojia.m.smzdm.com`, `user-api.smzdm.com`, `app-api.smzdm.com`, `haojia-api.smzdm.com` (+5) | OK |
 | `sub-store` | `medium` | 3 | 4,109,909 B | 45 | 105 | 36 | no | `sub.store` | WARN: dynamic exec (105 match(es)); WARN: invisible chars (U+0001, U+0002, U+0018, U+001F, U+200D) |
 | `vvebo` | `low` | 2 | 1,406 B | 0 | 0 | 2 | no | `api.weibo.cn` | OK |
 | `xiaomao-reverse-tools` | `high` | 4 | 68,953 B | 8 | 0 | 58 | no | `*` | HIGH: MITM `*` wildcard |
+| `youtube-enhance` | `low` | 2 | 176,997 B | 8 | 0 | 8 | no | `*.googlevideo.com`, `youtubei.googleapis.com` | OK |
 
 ## Per-Plugin Details
+
+### `12306-adblock` — 12306 去广告
+- **Risk level:** `low`
+- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in mgw.js.
+- **MITM hosts (1):** `mobile.12306.cn`
+- **Referenced script/mock URLs:** 1 (unrewritten: 0)
+- **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `mgw.js` | 4,535 B | 0 | 0 | 0 | no |
 
 ### `bilibili-adblock` — BiliBili: ADBlock
 - **Risk level:** `low`
@@ -81,6 +100,50 @@
 | `request.bundle.js` | 82,611 B | 3 | 0 | 8 | no |
 | `response.bundle.js` | 71,255 B | 0 | 0 | 8 | no |
 
+### `google-redirect` — Google 搜索重定向
+- **Risk level:** `low`
+- **Notes:** Pure 302 rewrite from google.cn / g.cn to www.google.com. Zero scripts.
+- **MITM hosts (2):** `www.google.cn`, `www.g.cn`
+- **Referenced script/mock URLs:** 0 (unrewritten: 0)
+- **Distinct URL domains in assets (0):** none
+
+### `iringo-weatherkit` — iRingo: WeatherKit
+- **Risk level:** `low`
+- **Notes:** Official open-source NSRingo/WeatherKit v4.0.0 replacing closed-source AppleWeatherEnhancer.lpx.
+- **MITM hosts (1):** `weatherkit.apple.com`
+- **Referenced script/mock URLs:** 6 (unrewritten: 0)
+- **Distinct URL domains in assets (12):** `api.caiyunapp.com`, `api.waqi.info`, `api2.waqi.info`, `caiyunapp.com`, `developer.qweather.com`, `raw.githubusercontent.com`, `singer.caiyunhub.com`, `waqi.info`, `weatherkit.apple.com`, `www.12379.cn`, `www.caiyunapp.com`, `www.qweather.com`
+- **Flags:** HIGH: `Access-Control-Allow-Origin: *` + eval/storage
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `request.bundle.js` | 265,969 B | 3 | 0 | 8 | YES |
+| `response.bundle.js` | 460,253 B | 3 | 0 | 8 | no |
+
+### `jd-adblock` — 京东去广告
+- **Risk level:** `low`
+- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in jd.js.
+- **MITM hosts (7):** `api.m.jd.com`, `*.jddebug.com`, `bdsp-x.jd.com`, `dsp-x.jd.com`, `storage.360buyimg.com`, `img*.360buyimg.com`, `storage.jd.com`
+- **Referenced script/mock URLs:** 1 (unrewritten: 0)
+- **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `jd.js` | 6,421 B | 0 | 0 | 0 | no |
+
+### `loonkit-diagnostics` — LoonKit · 网络辅助
+- **Risk level:** `low`
+- **Notes:** SHA-pinned open-source node/network/unlock diagnostics replacing Node_detection_tool.lpx. Zero MITM.
+- **MITM hosts (0):** none
+- **Referenced script/mock URLs:** 3 (unrewritten: 0)
+- **Distinct URL domains in assets (12):** `chatgpt.com`, `disney.api.edge.bamgrid.com`, `github.com`, `ios.chat.openai.com`, `ipconfig.is`, `startup.core.indazn.com`, `us1-prod-direct.discoveryplus.com`, `wifi.vivo.com.cn`, `www.gstatic.com`, `www.netflix.com`, `www.paramountplus.com`, `www.youtube.com`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `media-unlock.js` | 15,047 B | 2 | 0 | 0 | no |
+| `network-diagnostics.js` | 10,305 B | 2 | 0 | 0 | no |
+| `node-intelligence.js` | 8,355 B | 2 | 0 | 0 | no |
+
 ### `net-lsp-x` — 网络信息 𝕏
 - **Risk level:** `low`
 - **Notes:** IP / ASN / entrance-landing inspector. Triggers network-changed queries to public IP services on network switches.
@@ -93,9 +156,16 @@
 | :--- | ---: | ---: | ---: | ---: | :---: |
 | `net-lsp-x.js` | 63,873 B | 4 | 0 | 4 | YES |
 
+### `prevent-dns-leaks` — DNS 防泄露
+- **Risk level:** `low`
+- **Notes:** Pure routing rules for DNS leak test sites. Zero scripts, zero MITM.
+- **MITM hosts (0):** none
+- **Referenced script/mock URLs:** 0 (unrewritten: 0)
+- **Distinct URL domains in assets (0):** none
+
 ### `script-hub` — Script Hub: 重写 & 规则集转换
 - **Risk level:** `medium`
-- **Notes:** Official upstream (Script-Hub-Org/Script-Hub). Dynamically fetches and converts remote scripts on demand.
+- **Notes:** Official upstream (Script-Hub-Org/Script-Hub). Contains CORS * and URL-driven eval; keep disabled except when converting scripts.
 - **MITM hosts (2):** `script.hub`, `*.script.hub`
 - **Referenced script/mock URLs:** 4 (unrewritten: 0)
 - **Distinct URL domains in assets (14):** `api.boxjs.app`, `cdn.jsdelivr.net`, `cli.vuejs.org`, `github.com`, `local.text`, `mdn.io`, `new-issue.vuejs.org`, `quantumult.app`, `raw.githubusercontent.com`, `script.hub`, `t.me`, `unpkg.com`, `www.nsloon.com`, `www.w3.org`
@@ -107,6 +177,17 @@
 | `rule-parser.js` | 25,016 B | 4 | 4 | 4 | YES |
 | `script-converter.js` | 29,542 B | 10 | 4 | 11 | YES |
 | `script-hub.js` | 260,922 B | 4 | 3 | 4 | YES |
+
+### `smzdm-adblock` — 什么值得买去广告
+- **Risk level:** `low`
+- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in smzdm.js.
+- **MITM hosts (9):** `haojia.m.smzdm.com`, `user-api.smzdm.com`, `app-api.smzdm.com`, `haojia-api.smzdm.com`, `homepage-api.smzdm.com`, `article-api.smzdm.com`, `qianbao.smzdm.com`, `s-api.smzdm.com`, `post.m.smzdm.com`
+- **Referenced script/mock URLs:** 9 (unrewritten: 0)
+- **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `smzdm.js` | 4,870 B | 0 | 0 | 0 | no |
 
 ### `sub-store` — Sub-Store
 - **Risk level:** `medium`
@@ -148,4 +229,16 @@
 | `resp_inspector.js` | 13,783 B | 2 | 0 | 17 | no |
 | `sign_lab.js` | 25,759 B | 2 | 0 | 15 | no |
 | `vip_patch.js` | 16,052 B | 2 | 0 | 13 | no |
+
+### `youtube-enhance` — YouTube Enhance
+- **Risk level:** `low`
+- **Notes:** Adapted from open-source Maasea/sgmodule. Note: initplayback redirects matched encrypted innertube requests to init-stream.maasea.workers.dev.
+- **MITM hosts (2):** `*.googlevideo.com`, `youtubei.googleapis.com`
+- **Referenced script/mock URLs:** 3 (unrewritten: 0)
+- **Distinct URL domains in assets (2):** `github.com`, `init-stream.maasea.workers.dev`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `youtube.request.js` | 44,024 B | 4 | 0 | 4 | no |
+| `youtube.response.js` | 132,973 B | 4 | 0 | 4 | no |
 

@@ -1,0 +1,27 @@
+#!name = DNS 防泄露
+#!desc = 将常见 DNS 泄露检测站点分流至代理（纯规则，零脚本，零 MITM）
+#!author = fgh1024
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
+
+[Rule]
+DOMAIN-SUFFIX,dnsleaktest.com,PROXY
+DOMAIN-SUFFIX,dnsleak.com,PROXY
+DOMAIN-SUFFIX,expressvpn.com,PROXY
+DOMAIN-SUFFIX,nordvpn.com,PROXY
+DOMAIN-SUFFIX,surfshark.com,PROXY
+DOMAIN-SUFFIX,ipleak.net,PROXY
+DOMAIN-SUFFIX,perfect-privacy.com,PROXY
+DOMAIN-SUFFIX,browserleaks.com,PROXY
+DOMAIN-SUFFIX,browserleaks.org,PROXY
+DOMAIN-SUFFIX,vpnunlimited.com,PROXY
+DOMAIN-SUFFIX,whoer.net,PROXY
+DOMAIN-SUFFIX,whrq.net,PROXY
+DOMAIN-SUFFIX,astrill.com,PROXY
+DOMAIN-SUFFIX,astrill.org,PROXY
+DOMAIN-SUFFIX,dnsleak.asn247.net,PROXY
+DOMAIN-SUFFIX,surfsharkdns.com,PROXY
+DOMAIN-SUFFIX,pixelscan.net,PROXY
+DOMAIN,ipv4.ping0.cc,PROXY
+DOMAIN,ipv6.ping0.cc,PROXY
+DOMAIN-SUFFIX,ipapi.co,PROXY
+DOMAIN,ip-scan.adspower.net,PROXY

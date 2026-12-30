@@ -1,8 +1,32 @@
 {
   "repo": "fgh1024/loon-plugins",
   "branch": "main",
-  "updated_at": "2026-12-30T07:14:37+00:00",
+  "updated_at": "2026-12-30T07:45:35+00:00",
   "plugins": {
+    "12306-adblock": {
+      "id": "12306-adblock",
+      "name": "12306 去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/12306-adblock.plugin",
+      "upstream_sha256": "41da830c7880d6d08d8292f1f7417b99b7b62cf44559c059d45417f6f467c969",
+      "upstream_size": 582,
+      "plugin_file": "plugins/12306-adblock.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/12306-adblock.plugin",
+      "plugin_sha256": "5316f8b059cc0b9b40c0e2f7eff281f1c62e40538abf8748083e425ae1c1c460",
+      "plugin_size": 588,
+      "synced_at": "2026-12-30T07:45:22+00:00",
+      "assets": [
+        {
+          "filename": "mgw.js",
+          "upstream_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mgw.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/12306-adblock/mgw.js",
+          "sha256": "f243228a5973a6d9ddbc56f13c7a63765c066386b23ec2d5304c4bdfefeea6f7",
+          "size": 4535
+        }
+      ]
+    },
     "bilibili-adblock": {
       "id": "bilibili-adblock",
       "name": "BiliBili: ADBlock",
@@ -197,6 +221,115 @@
         }
       ]
     },
+    "google-redirect": {
+      "id": "google-redirect",
+      "name": "Google 搜索重定向",
+      "category": "utility",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/google-redirect.plugin",
+      "upstream_sha256": "cbbbbdb3f1416931b65592c5768f64133b1247bb2bb346608e922a9f2567e3be",
+      "upstream_size": 400,
+      "plugin_file": "plugins/google-redirect.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/google-redirect.plugin",
+      "plugin_sha256": "cbbbbdb3f1416931b65592c5768f64133b1247bb2bb346608e922a9f2567e3be",
+      "plugin_size": 400,
+      "synced_at": "2026-12-30T07:45:35+00:00",
+      "assets": []
+    },
+    "iringo-weatherkit": {
+      "id": "iringo-weatherkit",
+      "name": "iRingo: WeatherKit",
+      "category": "apple",
+      "risk_level": "low",
+      "source_type": "remote",
+      "upstream_url": "https://github.com/NSRingo/WeatherKit/releases/download/v4.0.0/iRingo.WeatherKit.lpx",
+      "upstream_sha256": "d709c799e0001a7c8e268509cb8130c014399d19c78d89bf57ceac57f270720a",
+      "upstream_size": 6340,
+      "plugin_file": "plugins/iringo-weatherkit.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/iringo-weatherkit.plugin",
+      "plugin_sha256": "4a020f3df79593c6416959b6b3394895e0d44e2bc7d20beb814d7f60d960b347",
+      "plugin_size": 6472,
+      "synced_at": "2026-12-30T07:45:16+00:00",
+      "assets": [
+        {
+          "filename": "request.bundle.js",
+          "upstream_url": "https://github.com/NSRingo/WeatherKit/releases/download/v4.0.0/request.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/iringo-weatherkit/request.bundle.js",
+          "sha256": "364719a335904c36d9aa69107f92fb84c7f9fd45ffd57ed7206a800d0a26f50c",
+          "size": 265969
+        },
+        {
+          "filename": "response.bundle.js",
+          "upstream_url": "https://github.com/NSRingo/WeatherKit/releases/download/v4.0.0/response.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/iringo-weatherkit/response.bundle.js",
+          "sha256": "f48e0309fb8925ab5e4f2c096567a324c45e5d6340b5e10622e5a4e384a4fd83",
+          "size": 460253
+        }
+      ]
+    },
+    "jd-adblock": {
+      "id": "jd-adblock",
+      "name": "京东去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/jd-adblock.plugin",
+      "upstream_sha256": "95c3f1af43bcd290b71c23b94c423cc44852f05307598a7fb01b682bc714757e",
+      "upstream_size": 2796,
+      "plugin_file": "plugins/jd-adblock.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/jd-adblock.plugin",
+      "plugin_sha256": "a101a5709a4c9c3718d0c3eb0ffcbef1b0efa0dc2d134fdf35330354025fdf38",
+      "plugin_size": 2799,
+      "synced_at": "2026-12-30T07:45:27+00:00",
+      "assets": [
+        {
+          "filename": "jd.js",
+          "upstream_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/jd.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/jd-adblock/jd.js",
+          "sha256": "ddf9ec8ab97d5e5a5e1bc171c0301350ba42f41b9dcd129c166c6a192ecb7957",
+          "size": 6421
+        }
+      ]
+    },
+    "loonkit-diagnostics": {
+      "id": "loonkit-diagnostics",
+      "name": "LoonKit · 网络辅助",
+      "category": "utility",
+      "risk_level": "low",
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/YohakuSama/loonkit/274dd172f147727445b15b9cc70a4c01881ad202/release/Network_Diagnostics.plugin",
+      "upstream_sha256": "a56f52a4be6b7d89e59f235bdaab9e37c4f8259855c26b1f41d3730b7af47dbb",
+      "upstream_size": 1369,
+      "plugin_file": "plugins/loonkit-diagnostics.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/loonkit-diagnostics.plugin",
+      "plugin_sha256": "04c85839f44b3e7b3e652afd6b03dfddb608038853cb783674d1029475d6c58c",
+      "plugin_size": 1288,
+      "synced_at": "2026-12-30T07:45:29+00:00",
+      "assets": [
+        {
+          "filename": "media-unlock.js",
+          "upstream_url": "https://raw.githubusercontent.com/YohakuSama/loonkit/45dd8bff200a69740178b7a2e0e087a47c8537d8/release/diagnostics/media-unlock.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/loonkit-diagnostics/media-unlock.js",
+          "sha256": "f51a5b0c104c0c3c36a513d62ac07d41e96f8b3b1828ec21b7a48207b39a0638",
+          "size": 15047
+        },
+        {
+          "filename": "network-diagnostics.js",
+          "upstream_url": "https://raw.githubusercontent.com/YohakuSama/loonkit/45dd8bff200a69740178b7a2e0e087a47c8537d8/release/diagnostics/network-diagnostics.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/loonkit-diagnostics/network-diagnostics.js",
+          "sha256": "20e361c8bee9194b5354e29e548009aeeb786bc52e791724ee2a8d7ca96c729c",
+          "size": 10305
+        },
+        {
+          "filename": "node-intelligence.js",
+          "upstream_url": "https://raw.githubusercontent.com/YohakuSama/loonkit/45dd8bff200a69740178b7a2e0e087a47c8537d8/release/diagnostics/node-intelligence.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/loonkit-diagnostics/node-intelligence.js",
+          "sha256": "42e731d670beca7a45d60be57ecf7517511db0f0493fbe0979079b7cb7bef105",
+          "size": 8355
+        }
+      ]
+    },
     "net-lsp-x": {
       "id": "net-lsp-x",
       "name": "网络信息 𝕏",
@@ -220,6 +353,22 @@
           "size": 63873
         }
       ]
+    },
+    "prevent-dns-leaks": {
+      "id": "prevent-dns-leaks",
+      "name": "DNS 防泄露",
+      "category": "utility",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/prevent-dns-leaks.plugin",
+      "upstream_sha256": "5e33aa2752fe73b736152ea61d9d3fb34bd3ac0867d2eced23b7d19638885f51",
+      "upstream_size": 934,
+      "plugin_file": "plugins/prevent-dns-leaks.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/prevent-dns-leaks.plugin",
+      "plugin_sha256": "5e33aa2752fe73b736152ea61d9d3fb34bd3ac0867d2eced23b7d19638885f51",
+      "plugin_size": 934,
+      "synced_at": "2026-12-30T07:45:33+00:00",
+      "assets": []
     },
     "script-hub": {
       "id": "script-hub",
@@ -263,6 +412,30 @@
           "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/script-hub/script-hub.js",
           "sha256": "f99b893402fe30b783a10faf22a8f18c0fb86d30618f6e057545e04982e9ce7c",
           "size": 260922
+        }
+      ]
+    },
+    "smzdm-adblock": {
+      "id": "smzdm-adblock",
+      "name": "什么值得买去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/smzdm-adblock.plugin",
+      "upstream_sha256": "7a3a662ba7fadc69a7fd8abd8ea6dbc7d1e9004f1a20ff4b444827d2f2ad6535",
+      "upstream_size": 2741,
+      "plugin_file": "plugins/smzdm-adblock.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/smzdm-adblock.plugin",
+      "plugin_sha256": "946159182c139ec6185105a6f2fb08ef0f20cd1d5f62035e7e68d92bfbfb78cf",
+      "plugin_size": 2795,
+      "synced_at": "2026-12-30T07:45:24+00:00",
+      "assets": [
+        {
+          "filename": "smzdm.js",
+          "upstream_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/smzdm.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/smzdm-adblock/smzdm.js",
+          "sha256": "7ed45ff3a292d28ef1ccbb3b12e7f949a4792e60c3e7275125fee297b0f2701e",
+          "size": 4870
         }
       ]
     },
@@ -377,6 +550,37 @@
           "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/vip_patch.js",
           "sha256": "89ae5a2be69ef6162aaccbc4f71d00e5db1e0e2a4db88597ba3421bc36d0cf48",
           "size": 16052
+        }
+      ]
+    },
+    "youtube-enhance": {
+      "id": "youtube-enhance",
+      "name": "YouTube Enhance",
+      "category": "youtube",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/youtube-enhance.plugin",
+      "upstream_sha256": "4c6649cbab77cdf0a85954e831b7bbf3be4c5cffb901aa56dc3a72016a6dcf65",
+      "upstream_size": 1973,
+      "plugin_file": "plugins/youtube-enhance.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/youtube-enhance.plugin",
+      "plugin_sha256": "932d541202cef3736b90cbf158cfb1419f725f887108999c9582e75209a704de",
+      "plugin_size": 2006,
+      "synced_at": "2026-12-30T07:45:14+00:00",
+      "assets": [
+        {
+          "filename": "youtube.request.js",
+          "upstream_url": "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.request.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/youtube-enhance/youtube.request.js",
+          "sha256": "3ecca15e06e76a31720092c581180f648ef2c45e494644941ba985c878efbb26",
+          "size": 44024
+        },
+        {
+          "filename": "youtube.response.js",
+          "upstream_url": "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/youtube-enhance/youtube.response.js",
+          "sha256": "f98483d5f5017514f82502253c0db5ce2d4ffb7839887aa2cadc22666f5a7f12",
+          "size": 132973
         }
       ]
     }

@@ -1,0 +1,11 @@
+#!name = Google 搜索重定向
+#!desc = 将 google.cn / g.cn 重定向至 www.google.com（纯重写，零脚本）
+#!author = fgh1024
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
+
+[Rewrite]
+^https?:\/\/(?:www\.)?g\.cn 302 https://www.google.com
+^https?:\/\/(?:www\.)?google\.cn 302 https://www.google.com
+
+[MITM]
+hostname = www.google.cn, www.g.cn

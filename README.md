@@ -1,6 +1,6 @@
 # loon-plugins
 
-自托管并经过安全审计的 Loon 插件镜像仓库。
+自托管并经过安全审计的 Loon 插件镜像仓库（共 **17 个**插件，全面替代闭源加密的 `kelee.one` 插件）。
 
 **核心安全原则：**
 1. **零上游热更新**：每个 `.plugin` 引用的全部脚本（`.js` / `.mjs` / `.html` / `.json` / `.css`）均已完整同步至本仓库 `assets/<plugin-id>/`，并将 `script-path=`、`script()`、`mock_file()` 全部改写指向本仓库。
@@ -11,17 +11,25 @@
 
 ## 手机 Loon 订阅地址
 
-> **风险提示**：标有 `high` 的两个插件平时请保持**关闭**，仅在需要时临时开启。
+> **风险提示**：标有 `high` 的两个插件（`boxjs`、`xiaomao-reverse-tools`）以及 `script-hub` 平时请保持**关闭**，仅在需要时临时开启。
 
 | 插件 | 风险等级 | Loon 订阅 URL | 使用说明 |
 | :--- | :---: | :--- | :--- |
 | Biliverse: Enhanced | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/biliverse-enhanced.plugin` | B 站增强与 UI 自定义，已锁定 PreferencePanes 资源 |
 | BiliBili: ADBlock | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/bilibili-adblock.plugin` | B 站去广告；空降助手会向 `bsbsb.top` 发起 GET 查询（可按需关闭） |
 | DualSubs: YouTube | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/dualsubs-youtube.plugin` | YouTube 双语字幕，已锁定 Universal 与 PreferencePanes 资源 |
+| YouTube Enhance | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/youtube-enhance.plugin` | 开源 `Maasea/sgmodule` 适配；注：特定 `initplayback` 会重定向至 `init-stream.maasea.workers.dev` |
+| iRingo: WeatherKit | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/iringo-weatherkit.plugin` | 官方开源 `NSRingo/WeatherKit` v4.0.0，替代可莉天气增强 |
+| 12306 去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/12306-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`mgw.js` 零外联） |
+| 什么值得买去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/smzdm-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`smzdm.js` 零外联） |
+| 京东去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/jd-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`jd.js` 零外联） |
 | 网络信息 𝕏 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/net-lsp-x.plugin` | IP / ASN / 入口落地检测，切网时触发公开 IP 查询 |
+| LoonKit · 网络辅助 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/loonkit-diagnostics.plugin` | 开源 `YohakuSama/loonkit` 锁定 SHA 诊断插件，零 MITM |
+| DNS 防泄露 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/prevent-dns-leaks.plugin` | 纯规则分流 DNS 泄露检测站，零脚本零 MITM |
+| Google 搜索重定向 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/google-redirect.plugin` | 纯 302 重写（`google.cn` / `g.cn` → `www.google.com`），零脚本 |
 | VVebo Loon 专用 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/vvebo.plugin` | 修复 VVebo 时间线与粉丝列表（零外部请求） |
-| Sub-Store | `medium` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/sub-store.plugin` | 官方上游 `sub-store-org/Sub-Store`，已收紧 CORS 白名单，管理订阅与可选 Gist 同步 |
-| Script Hub | `medium` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/script-hub.plugin` | 官方上游 `Script-Hub-Org/Script-Hub`；含 `CORS *` 及预处理参数 `eval()`，**建议按需开启、用完关闭** |
+| Sub-Store | `medium` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/sub-store.plugin` | 官方上游 `sub-store-org/Sub-Store`，已收紧 CORS 白名单 |
+| Script Hub | `medium` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/script-hub.plugin` | 官方上游 `Script-Hub-Org/Script-Hub`；含 `CORS *` 及预处理参数 `eval()`，**按需开启、用完关闭** |
 | BoxJs | `high` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/boxjs.plugin` | `CORS *` + 无鉴权 `/api/runScript` (`eval`)，**平时关闭，改配置时再开** |
 | XiaoMao 逆向分析工具链 | `high` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/xiaomao-reverse-tools.plugin` | 注入 `MITM hostname = *` 抓全量 body，**平时关闭，逆向时再开** |
 
@@ -54,21 +62,6 @@ python3 tools/audit_plugins.py --strict
 
 ---
 
-## 后续导入本地 / `kelee.one` 插件
+## 导入本地 / 手动适配插件
 
-对于开启 Cloudflare 防护、无法自动拉取的 `.lpx` 插件，可从手机 Loon 导出或复制内容放到 `local/<plugin-id>.plugin`，然后在 `upstream.json` 中登记：
-
-```json
-{
-  "id": "example-plugin",
-  "name": "Example Plugin",
-  "category": "utility",
-  "risk_level": "low",
-  "enabled": true,
-  "source_type": "local",
-  "local_path": "local/example-plugin.plugin",
-  "notes": "Imported manually from Loon"
-}
-```
-
-再执行 `python3 tools/sync_upstream.py apply`，脚本会自动抓取引用的外部 JS 并完成改写与审计。
+将插件源文件放到 `local/<plugin-id>.plugin`，在 `upstream.json` 中登记 `"source_type": "local"` 与 `"local_path"` 后执行 `python3 tools/sync_upstream.py apply`，脚本会自动抓取引用的外部 JS、改写链接并完成审计。
