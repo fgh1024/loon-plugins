@@ -1,7 +1,7 @@
 # Loon Plugins Security Audit Report
 
-- **Generated at (UTC):** `2026-12-30T07:45:39+00:00`
-- **Plugins audited:** 17
+- **Generated at (UTC):** `2026-12-30T08:19:46+00:00`
+- **Plugins audited:** 21
 - **Unrewritten upstream script/mock URLs:** 0
 - **Potential secret leaks:** 0
 
@@ -10,6 +10,7 @@
 | Plugin ID | Risk | Assets | Size | Net Matches | Dynamic Exec | Storage | CORS `*` | MITM Hosts | Flags |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :---: | :--- | :--- |
 | `12306-adblock` | `low` | 1 | 4,535 B | 0 | 0 | 0 | no | `mobile.12306.cn` | OK |
+| `amap-adblock` | `low` | 1 | 21,690 B | 0 | 0 | 0 | no | `amap-aos-info-nogw.amap.com`, `m*.amap.com`, `oss.amap.com`, `sns.amap.com` | OK |
 | `bilibili-adblock` | `low` | 3 | 1,312,261 B | 3 | 0 | 16 | no | `biliverse.github.io`, `manga.bilibili.com`, `api.live.bilibili.com`, `api.vc.bilibili.com` (+9) | OK |
 | `biliverse-enhanced` | `low` | 8 | 507,923 B | 4 | 0 | 27 | no | `biliverse.github.io`, `app.bilibili.com`, `app.biliapi.net`, `grpc.biliapi.net` | OK |
 | `boxjs` | `high` | 1 | 114,244 B | 4 | 1 | 4 | YES | `boxjs.com`, `boxjs.net`, `*.boxjs.com`, `*.boxjs.net` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage; WARN: dynamic exec (1 match(es)) |
@@ -18,12 +19,15 @@
 | `iringo-weatherkit` | `low` | 2 | 726,222 B | 6 | 0 | 16 | YES | `weatherkit.apple.com` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage |
 | `jd-adblock` | `low` | 1 | 6,421 B | 0 | 0 | 0 | no | `api.m.jd.com`, `*.jddebug.com`, `bdsp-x.jd.com`, `dsp-x.jd.com` (+3) | OK |
 | `loonkit-diagnostics` | `low` | 3 | 33,707 B | 6 | 0 | 0 | no | - | OK |
+| `meituan-adblock` | `low` | 1 | 2,090 B | 0 | 0 | 0 | no | `apimobile.meituan.com`, `img.meituan.net`, `p*.meituan.net`, `www.meituan.com` (+5) | OK |
 | `net-lsp-x` | `low` | 1 | 63,873 B | 4 | 0 | 4 | YES | `net-lsp-x.com` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage |
 | `prevent-dns-leaks` | `low` | 0 | 0 B | 0 | 0 | 0 | no | - | OK |
 | `script-hub` | `medium` | 4 | 540,998 B | 22 | 15 | 23 | YES | `script.hub`, `*.script.hub` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage; WARN: dynamic exec (15 match(es)) |
 | `smzdm-adblock` | `low` | 1 | 4,870 B | 0 | 0 | 0 | no | `haojia.m.smzdm.com`, `user-api.smzdm.com`, `app-api.smzdm.com`, `haojia-api.smzdm.com` (+5) | OK |
 | `sub-store` | `medium` | 3 | 4,109,909 B | 45 | 105 | 36 | no | `sub.store` | WARN: dynamic exec (105 match(es)); WARN: invisible chars (U+0001, U+0002, U+0018, U+001F, U+200D) |
 | `vvebo` | `low` | 2 | 1,406 B | 0 | 0 | 2 | no | `api.weibo.cn` | OK |
+| `weibo-adblock` | `low` | 1 | 44,872 B | 0 | 0 | 0 | no | `*.weibo.cn`, `*.weibo.com` | OK |
+| `xiaohongshu-adblock` | `low` | 1 | 24,734 B | 4 | 0 | 4 | no | `mediacloud.xiaohongshu.com`, `edith.xiaohongshu.com`, `www.xiaohongshu.com`, `rec.xiaohongshu.com` (+1) | OK |
 | `xiaomao-reverse-tools` | `high` | 4 | 68,953 B | 8 | 0 | 58 | no | `*` | HIGH: MITM `*` wildcard |
 | `youtube-enhance` | `low` | 2 | 176,997 B | 8 | 0 | 8 | no | `*.googlevideo.com`, `youtubei.googleapis.com` | OK |
 
@@ -39,6 +43,17 @@
 | Asset | Size | Net | Exec | Store | CORS `*` |
 | :--- | ---: | ---: | ---: | ---: | :---: |
 | `mgw.js` | 4,535 B | 0 | 0 | 0 | no |
+
+### `amap-adblock` — 高德地图去广告
+- **Risk level:** `low`
+- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in amap.js.
+- **MITM hosts (4):** `amap-aos-info-nogw.amap.com`, `m*.amap.com`, `oss.amap.com`, `sns.amap.com`
+- **Referenced script/mock URLs:** 14 (unrewritten: 0)
+- **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `amap.js` | 21,690 B | 0 | 0 | 0 | no |
 
 ### `bilibili-adblock` — BiliBili: ADBlock
 - **Risk level:** `low`
@@ -144,6 +159,17 @@
 | `network-diagnostics.js` | 10,305 B | 2 | 0 | 0 | no |
 | `node-intelligence.js` | 8,355 B | 2 | 0 | 0 | no |
 
+### `meituan-adblock` — 美团去广告
+- **Risk level:** `low`
+- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in meituan.js.
+- **MITM hosts (9):** `apimobile.meituan.com`, `img.meituan.net`, `p*.meituan.net`, `www.meituan.com`, `s3plus.meituan.net`, `w.meituan.net`, `flowplus.meituan.net`, `portal-portm.meituan.com`, `sqt.meituan.com`
+- **Referenced script/mock URLs:** 1 (unrewritten: 0)
+- **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `meituan.js` | 2,090 B | 0 | 0 | 0 | no |
+
 ### `net-lsp-x` — 网络信息 𝕏
 - **Risk level:** `low`
 - **Notes:** IP / ASN / entrance-landing inspector. Triggers network-changed queries to public IP services on network switches.
@@ -214,6 +240,28 @@
 | :--- | ---: | ---: | ---: | ---: | :---: |
 | `fix-vvebo-fans.js` | 277 B | 0 | 0 | 0 | no |
 | `fix-vvebo-user-timeline.js` | 1,129 B | 0 | 0 | 2 | no |
+
+### `weibo-adblock` — 微博去广告
+- **Risk level:** `low`
+- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in weibo.js.
+- **MITM hosts (2):** `*.weibo.cn`, `*.weibo.com`
+- **Referenced script/mock URLs:** 19 (unrewritten: 0)
+- **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `weibo.js` | 44,872 B | 0 | 0 | 0 | no |
+
+### `xiaohongshu-adblock` — 小红书去广告
+- **Risk level:** `low`
+- **Notes:** Adapted from open-source zirawell/R-Store. Env() boilerplate only; zero $.get/$.post outbound calls.
+- **MITM hosts (5):** `mediacloud.xiaohongshu.com`, `edith.xiaohongshu.com`, `www.xiaohongshu.com`, `rec.xiaohongshu.com`, `ci.xiaohongshu.com`
+- **Referenced script/mock URLs:** 11 (unrewritten: 0)
+- **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `xiaohongshu.js` | 24,734 B | 4 | 0 | 4 | no |
 
 ### `xiaomao-reverse-tools` — XiaoMao 逆向分析工具链（4 合 1）
 - **Risk level:** `high`

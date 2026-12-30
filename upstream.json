@@ -174,6 +174,46 @@
       "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/adapt/loon/XiaoMaoReverseTools.plugin",
       "warning_comment": "WARNING [HIGH RISK]: Injects MITM hostname = * and inspects all HTTPS request/response bodies. Keep DISABLED unless actively reverse-engineering!",
       "notes": "Static code is currently clean, but wildcard MITM exposes all HTTPS traffic. Keep disabled by default."
+    },
+    {
+      "id": "amap-adblock",
+      "name": "高德地图去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "local",
+      "local_path": "local/amap-adblock.plugin",
+      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in amap.js."
+    },
+    {
+      "id": "meituan-adblock",
+      "name": "美团去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "local",
+      "local_path": "local/meituan-adblock.plugin",
+      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in meituan.js."
+    },
+    {
+      "id": "xiaohongshu-adblock",
+      "name": "小红书去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "local",
+      "local_path": "local/xiaohongshu-adblock.plugin",
+      "notes": "Adapted from open-source zirawell/R-Store. Env() boilerplate only; zero $.get/$.post outbound calls."
+    },
+    {
+      "id": "weibo-adblock",
+      "name": "微博去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "local",
+      "local_path": "local/weibo-adblock.plugin",
+      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in weibo.js."
     }
   ]
 }

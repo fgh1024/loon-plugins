@@ -1,7 +1,7 @@
 {
   "repo": "fgh1024/loon-plugins",
   "branch": "main",
-  "updated_at": "2026-12-30T07:45:35+00:00",
+  "updated_at": "2026-12-30T08:19:42+00:00",
   "plugins": {
     "12306-adblock": {
       "id": "12306-adblock",
@@ -24,6 +24,30 @@
           "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/12306-adblock/mgw.js",
           "sha256": "f243228a5973a6d9ddbc56f13c7a63765c066386b23ec2d5304c4bdfefeea6f7",
           "size": 4535
+        }
+      ]
+    },
+    "amap-adblock": {
+      "id": "amap-adblock",
+      "name": "高德地图去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/amap-adblock.plugin",
+      "upstream_sha256": "c79c6d7ab82f82234375ed1e57de97e402b646eb1aa4d8493ed9f0570ace742c",
+      "upstream_size": 5581,
+      "plugin_file": "plugins/amap-adblock.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/amap-adblock.plugin",
+      "plugin_sha256": "c4310ed88e19473b7512b2209f12aeba482e228c9300610adbfda50deb43d24f",
+      "plugin_size": 5651,
+      "synced_at": "2026-12-30T08:19:36+00:00",
+      "assets": [
+        {
+          "filename": "amap.js",
+          "upstream_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/amap.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/amap-adblock/amap.js",
+          "sha256": "f972c090681ff70942280c80f11687be330bbfbe77f1837dcea99f44e4663677",
+          "size": 21690
         }
       ]
     },
@@ -330,6 +354,30 @@
         }
       ]
     },
+    "meituan-adblock": {
+      "id": "meituan-adblock",
+      "name": "美团去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/meituan-adblock.plugin",
+      "upstream_sha256": "d8a9dcb04e2e1bfd953c8640f1a44878cb70d30149e88d72783d50df20b5f537",
+      "upstream_size": 2668,
+      "plugin_file": "plugins/meituan-adblock.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/meituan-adblock.plugin",
+      "plugin_sha256": "7a378aa015f8b907719bed61f785a815a8e8958ac84b906bc1122e6b9167bff6",
+      "plugin_size": 2676,
+      "synced_at": "2026-12-30T08:19:38+00:00",
+      "assets": [
+        {
+          "filename": "meituan.js",
+          "upstream_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/meituan.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/meituan-adblock/meituan.js",
+          "sha256": "49397f334f7186928d31383561a6cc237482bf28f285b8de11493cc29f2d10c3",
+          "size": 2090
+        }
+      ]
+    },
     "net-lsp-x": {
       "id": "net-lsp-x",
       "name": "网络信息 𝕏",
@@ -505,6 +553,54 @@
           "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/vvebo/fix-vvebo-user-timeline.js",
           "sha256": "626d2f6f927dd940b728b45c362f4ca6f5c027c57228c62401a3f65f18699144",
           "size": 1129
+        }
+      ]
+    },
+    "weibo-adblock": {
+      "id": "weibo-adblock",
+      "name": "微博去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/weibo-adblock.plugin",
+      "upstream_sha256": "edafba3f1a53c7cd07f309e266f560f4a28d58548a9b6213b8cac5c81a606812",
+      "upstream_size": 8181,
+      "plugin_file": "plugins/weibo-adblock.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/weibo-adblock.plugin",
+      "plugin_sha256": "a5af6491d2588428ad9268421057b7949fe015bd9d30009990532c0c5963c086",
+      "plugin_size": 8295,
+      "synced_at": "2026-12-30T08:19:42+00:00",
+      "assets": [
+        {
+          "filename": "weibo.js",
+          "upstream_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/weibo.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/weibo-adblock/weibo.js",
+          "sha256": "03e1324d5652bf018856cf7968dcaa3dcb0e1e52ed353a23df853219b7318b78",
+          "size": 44872
+        }
+      ]
+    },
+    "xiaohongshu-adblock": {
+      "id": "xiaohongshu-adblock",
+      "name": "小红书去广告",
+      "category": "adblock",
+      "risk_level": "low",
+      "source_type": "local",
+      "upstream_url": "local/xiaohongshu-adblock.plugin",
+      "upstream_sha256": "2aa51d7ee90ae2f9c2f48a9747cd3a7bb903d4447682eae734c1a5212182d890",
+      "upstream_size": 4776,
+      "plugin_file": "plugins/xiaohongshu-adblock.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/xiaohongshu-adblock.plugin",
+      "plugin_sha256": "e570b856af8c4dce21e98004c22ad889293cabf25ba735b19eacc55409d3e988",
+      "plugin_size": 4908,
+      "synced_at": "2026-12-30T08:19:40+00:00",
+      "assets": [
+        {
+          "filename": "xiaohongshu.js",
+          "upstream_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/xiaohongshu.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaohongshu-adblock/xiaohongshu.js",
+          "sha256": "3848b97e365f23a08a99806fe9b9ee509a52a0eaf072667d6a43eeb9dc60ec87",
+          "size": 24734
         }
       ]
     },

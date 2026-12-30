@@ -1,6 +1,6 @@
 # loon-plugins
 
-自托管并经过安全审计的 Loon 插件镜像仓库（共 **17 个**插件，全面替代闭源加密的 `kelee.one` 插件）。
+自托管并经过安全审计的 Loon 插件镜像仓库（共 **21 个**插件，全面替代闭源加密的 `kelee.one` 插件）。
 
 **核心安全原则：**
 1. **零上游热更新**：每个 `.plugin` 引用的全部脚本（`.js` / `.mjs` / `.html` / `.json` / `.css`）均已完整同步至本仓库 `assets/<plugin-id>/`，并将 `script-path=`、`script()`、`mock_file()` 全部改写指向本仓库。
@@ -23,6 +23,10 @@
 | 12306 去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/12306-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`mgw.js` 零外联） |
 | 什么值得买去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/smzdm-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`smzdm.js` 零外联） |
 | 京东去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/jd-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`jd.js` 零外联） |
+| 高德地图去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/amap-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`amap.js` 零外联） |
+| 美团去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/meituan-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`meituan.js` 零外联） |
+| 小红书去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/xiaohongshu-adblock.plugin` | 开源 `zirawell/R-Store` 适配（无外传） |
+| 微博去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/weibo-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`weibo.js` 零外联） |
 | 网络信息 𝕏 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/net-lsp-x.plugin` | IP / ASN / 入口落地检测，切网时触发公开 IP 查询 |
 | LoonKit · 网络辅助 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/loonkit-diagnostics.plugin` | 开源 `YohakuSama/loonkit` 锁定 SHA 诊断插件，零 MITM |
 | DNS 防泄露 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/prevent-dns-leaks.plugin` | 纯规则分流 DNS 泄露检测站，零脚本零 MITM |
