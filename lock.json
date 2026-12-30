@@ -1,0 +1,384 @@
+{
+  "repo": "fgh1024/loon-plugins",
+  "branch": "main",
+  "updated_at": "2026-12-30T07:14:37+00:00",
+  "plugins": {
+    "bilibili-adblock": {
+      "id": "bilibili-adblock",
+      "name": "BiliBili: ADBlock",
+      "category": "bilibili",
+      "risk_level": "low",
+      "source_type": "remote",
+      "upstream_url": "https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin",
+      "upstream_sha256": "d473481f4d566cb5187ddaed46cb3e80ee432f2101fe0cc7f6ea09fec3d622f8",
+      "upstream_size": 20373,
+      "plugin_file": "plugins/bilibili-adblock.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/bilibili-adblock.plugin",
+      "plugin_sha256": "0c7ff1be309eadd39bf7b79cfdfb255d931837fe96b8898df2c42ab5603eb372",
+      "plugin_size": 20725,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "BiliBili.ADBlock.boxjs.json",
+          "upstream_url": "https://github.com/Biliverse/ADBlock/releases/download/v0.7.5/BiliBili.ADBlock.boxjs.json",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/bilibili-adblock/BiliBili.ADBlock.boxjs.json",
+          "sha256": "f5fb1319de5b2258064ac9180e73654b9c0ed29ee395d4c36b6e22e05990360b",
+          "size": 5981
+        },
+        {
+          "filename": "request.bundle.js",
+          "upstream_url": "https://github.com/Biliverse/ADBlock/releases/download/v0.7.5/request.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/bilibili-adblock/request.bundle.js",
+          "sha256": "47d002c07da40357110c8ae5406f117bc608812d075eb54a54b2cbd768ea5b1a",
+          "size": 215238
+        },
+        {
+          "filename": "response.bundle.js",
+          "upstream_url": "https://github.com/Biliverse/ADBlock/releases/download/v0.7.5/response.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/bilibili-adblock/response.bundle.js",
+          "sha256": "e8768eb5c75bbfaea78f5798ac7827c431f81a61416a7877753f36dd36b9cb60",
+          "size": 1091042
+        }
+      ]
+    },
+    "biliverse-enhanced": {
+      "id": "biliverse-enhanced",
+      "name": "Biliverse: Enhanced",
+      "category": "bilibili",
+      "risk_level": "low",
+      "source_type": "remote",
+      "upstream_url": "https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin",
+      "upstream_sha256": "0579d8577ccfe633e1f336c08ac58a808ea14b4004544dc1db3bcc3d515d01a2",
+      "upstream_size": 6968,
+      "plugin_file": "plugins/biliverse-enhanced.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/biliverse-enhanced.plugin",
+      "plugin_sha256": "b4636682448cd5cfc684f28e8595bcb8cf094dde194194a130ff770af571a9f7",
+      "plugin_size": 7308,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "bridge.mjs",
+          "upstream_url": "https://biliverse.github.io/settings/bridge.mjs",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/biliverse-enhanced/bridge.mjs",
+          "sha256": "83134692a70806ae146ec4007038412c1b2ba07c5831becee9a0186edf2f3e01",
+          "size": 6715
+        },
+        {
+          "filename": "home.json",
+          "upstream_url": "https://biliverse.github.io/settings/home.json",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/biliverse-enhanced/home.json",
+          "sha256": "ebc6828c5c96e630f381b6bb63d533f08c16285ae4335b3eb2f0bd0e1d7b2ed8",
+          "size": 2077
+        },
+        {
+          "filename": "theme.css",
+          "upstream_url": "https://biliverse.github.io/settings/theme.css",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/biliverse-enhanced/theme.css",
+          "sha256": "373b08e83a4727826a35df50ff889c95088783cc4a9d299f57c47d40be8a575f",
+          "size": 1584
+        },
+        {
+          "filename": "Biliverse.Enhanced.PreferencePanes.json",
+          "upstream_url": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/Biliverse.Enhanced.PreferencePanes.json",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/biliverse-enhanced/Biliverse.Enhanced.PreferencePanes.json",
+          "sha256": "c2a52e91be335056009f1834157c1cda86537bffa2e28d329d6fdd40168f2bf5",
+          "size": 8158
+        },
+        {
+          "filename": "request.bundle.js",
+          "upstream_url": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/request.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/biliverse-enhanced/request.bundle.js",
+          "sha256": "5b440fb492899ddbdc25846ad750af3cf8577b9bb1f497a0630ca32820b58ea4",
+          "size": 149812
+        },
+        {
+          "filename": "response.bundle.js",
+          "upstream_url": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/response.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/biliverse-enhanced/response.bundle.js",
+          "sha256": "54cb339ebdaa3f1da03cb11e0baa0aaf4dd1464b561618a219001b80f4b61a29",
+          "size": 165562
+        },
+        {
+          "filename": "api.js",
+          "upstream_url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/api.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/biliverse-enhanced/api.js",
+          "sha256": "2892d3dbc2544207faf73a6f46f11b6247d6f0ac994a79a6159a993eb57db13e",
+          "size": 56479
+        },
+        {
+          "filename": "home.html",
+          "upstream_url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.html",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/biliverse-enhanced/home.html",
+          "sha256": "ded5d3650176881f3284379ea78f06d047c255ef0a23c4db9738cf891b91145d",
+          "size": 117536
+        }
+      ]
+    },
+    "boxjs": {
+      "id": "boxjs",
+      "name": "BoxJs",
+      "category": "debug-tool",
+      "risk_level": "high",
+      "source_type": "remote",
+      "upstream_url": "https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.loon.plugin",
+      "upstream_sha256": "635ad59a07360a0747201615ce128193a9072be95fee1dab496d0b1e68386162",
+      "upstream_size": 516,
+      "plugin_file": "plugins/boxjs.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/boxjs.plugin",
+      "plugin_sha256": "a163850b1cd4055045626d5c9a3857f38c6bc1296d19cfc62b96d7a4ba3c085a",
+      "plugin_size": 676,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "chavy.boxjs.js",
+          "upstream_url": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/chavy.boxjs.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/boxjs/chavy.boxjs.js",
+          "sha256": "0718c45f50746b86649cd8b66ac38e560787a69acae7fd173a7d9d24b7a8b7dc",
+          "size": 114244
+        }
+      ]
+    },
+    "dualsubs-youtube": {
+      "id": "dualsubs-youtube",
+      "name": "DualSubs: YouTube",
+      "category": "youtube",
+      "risk_level": "low",
+      "source_type": "remote",
+      "upstream_url": "https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.plugin",
+      "upstream_sha256": "c02a84f7b494657b79dd53eb4e28c409112fbd1560599f6d80db253d0bbbeab9",
+      "upstream_size": 6714,
+      "plugin_file": "plugins/dualsubs-youtube.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/dualsubs-youtube.plugin",
+      "plugin_sha256": "c7da7de570f1b57266c1832094b21a2a10ee9ce8096b4f014f7aae6e685aa5fc",
+      "plugin_size": 7019,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "Composite.Subtitles.response.bundle.js",
+          "upstream_url": "https://github.com/DualSubs/Universal/releases/latest/download/Composite.Subtitles.response.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/dualsubs-youtube/Composite.Subtitles.response.bundle.js",
+          "sha256": "08ebbba8f1ab77c620894291f379e88a81988cdf115fdfa0740963efac03eb04",
+          "size": 65498
+        },
+        {
+          "filename": "Translate.response.bundle.js",
+          "upstream_url": "https://github.com/DualSubs/Universal/releases/latest/download/Translate.response.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/dualsubs-youtube/Translate.response.bundle.js",
+          "sha256": "7b2c88c1466c6b74609d3121436b8863405667f34ce10eeaecf37ed53e8c109f",
+          "size": 125684
+        },
+        {
+          "filename": "DualSubs.YouTube.PreferencePanes.json",
+          "upstream_url": "https://github.com/DualSubs/YouTube/releases/download/v1.6.1/DualSubs.YouTube.PreferencePanes.json",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/dualsubs-youtube/DualSubs.YouTube.PreferencePanes.json",
+          "sha256": "f0fd4167c7c9f23efdf189a30674f02daf29ba085a7afce2d74ea244b1780967",
+          "size": 1953
+        },
+        {
+          "filename": "request.bundle.js",
+          "upstream_url": "https://github.com/DualSubs/YouTube/releases/download/v1.6.1/request.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/dualsubs-youtube/request.bundle.js",
+          "sha256": "fc24de504bf78d9b5064bbce603cd9b86ddd817441d6298e4d242874c94b2804",
+          "size": 82611
+        },
+        {
+          "filename": "response.bundle.js",
+          "upstream_url": "https://github.com/DualSubs/YouTube/releases/download/v1.6.1/response.bundle.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/dualsubs-youtube/response.bundle.js",
+          "sha256": "5087ae88308cefa242e4896438318c3788c4c982f9b51927ea7eeef35b26d835",
+          "size": 71255
+        },
+        {
+          "filename": "api.js",
+          "upstream_url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/api.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/dualsubs-youtube/api.js",
+          "sha256": "2892d3dbc2544207faf73a6f46f11b6247d6f0ac994a79a6159a993eb57db13e",
+          "size": 56479
+        }
+      ]
+    },
+    "net-lsp-x": {
+      "id": "net-lsp-x",
+      "name": "网络信息 𝕏",
+      "category": "utility",
+      "risk_level": "low",
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/xream/scripts/main/surge/modules/network-info/net-lsp-x.plugin",
+      "upstream_sha256": "3958ef2d1b1b7774580e013921b2c4c7b36c60a6527adcb39a9ad4bf978ea8a1",
+      "upstream_size": 1497,
+      "plugin_file": "plugins/net-lsp-x.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/net-lsp-x.plugin",
+      "plugin_sha256": "b8a9392a7d232da4a97882e5082b095c3d32d7b9ea277da9f5f83e3f8236862e",
+      "plugin_size": 1488,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "net-lsp-x.js",
+          "upstream_url": "https://raw.githubusercontent.com/xream/scripts/main/surge/modules/network-info/net-lsp-x.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/net-lsp-x/net-lsp-x.js",
+          "sha256": "efcedfe72a613b314609f2ed82ea716d821d5c1d7db15012fe4ead218b3fc5a4",
+          "size": 63873
+        }
+      ]
+    },
+    "script-hub": {
+      "id": "script-hub",
+      "name": "Script Hub: 重写 & 规则集转换",
+      "category": "utility",
+      "risk_level": "medium",
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin",
+      "upstream_sha256": "5c3db8f3e90542e7588bc2b5a26ba87f83b513ccb0196a332345b787662f057b",
+      "upstream_size": 1830,
+      "plugin_file": "plugins/script-hub.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/script-hub.plugin",
+      "plugin_sha256": "93fbbf2c5cc0b68c4053ca2590890ba51d1309b0a14e896fe3e10c943695e4d1",
+      "plugin_size": 1882,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "Rewrite-Parser.js",
+          "upstream_url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/Rewrite-Parser.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/script-hub/Rewrite-Parser.js",
+          "sha256": "11c62b5b34016325bc794b5b7a106f92ceead0cc448c29165a03461546deb21d",
+          "size": 225518
+        },
+        {
+          "filename": "rule-parser.js",
+          "upstream_url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/rule-parser.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/script-hub/rule-parser.js",
+          "sha256": "aca523a4e23ba7a3372e070e2d4f9cb4dfc6ecebef8b7e8d2cb6bd00f9b09d61",
+          "size": 25016
+        },
+        {
+          "filename": "script-converter.js",
+          "upstream_url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/script-converter.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/script-hub/script-converter.js",
+          "sha256": "27fc22ac5a40364fbe0728d7264e163431656e7b142cde6337ecad11e5d60b78",
+          "size": 29542
+        },
+        {
+          "filename": "script-hub.js",
+          "upstream_url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/script-hub.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/script-hub/script-hub.js",
+          "sha256": "f99b893402fe30b783a10faf22a8f18c0fb86d30618f6e057545e04982e9ce7c",
+          "size": 260922
+        }
+      ]
+    },
+    "sub-store": {
+      "id": "sub-store",
+      "name": "Sub-Store",
+      "category": "utility",
+      "risk_level": "medium",
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon.plugin",
+      "upstream_sha256": "fe9ed6a258e50b84918bea1954b1d453f68934b214bb7ed888f41128c248a033",
+      "upstream_size": 1671,
+      "plugin_file": "plugins/sub-store.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/sub-store.plugin",
+      "plugin_sha256": "f0a1e5a76bf18c4cee4c55aa8806fcdc73c6fb7e5eb2484405714cf84336d167",
+      "plugin_size": 1698,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "cron-sync-artifacts.min.js",
+          "upstream_url": "https://github.com/sub-store-org/Sub-Store/releases/latest/download/cron-sync-artifacts.min.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/sub-store/cron-sync-artifacts.min.js",
+          "sha256": "6a054234ddfd826818d72cb2bae34a24fea697487486c46e30f36ad792987a3f",
+          "size": 1333066
+        },
+        {
+          "filename": "sub-store-0.min.js",
+          "upstream_url": "https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-0.min.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/sub-store/sub-store-0.min.js",
+          "sha256": "8bdabb9a52e89f025f76a56b2c3c981e895226e8ed6de8fceca8d472819c44a4",
+          "size": 1403878
+        },
+        {
+          "filename": "sub-store-1.min.js",
+          "upstream_url": "https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/sub-store/sub-store-1.min.js",
+          "sha256": "17fe5c448cefb385f3154e17ee4a04fa2c6ebb66eb81ff441cbf218a9a2e5929",
+          "size": 1372965
+        }
+      ]
+    },
+    "vvebo": {
+      "id": "vvebo",
+      "name": "VVebo Loon 专用",
+      "category": "weibo",
+      "risk_level": "low",
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/androidcn/userscripts/main/VVebo.plugin",
+      "upstream_sha256": "389bdb0fb33346a2510aad2f2527cf41642e5ff1dbf348a3627a47306fd96687",
+      "upstream_size": 1168,
+      "plugin_file": "plugins/vvebo.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/vvebo.plugin",
+      "plugin_sha256": "687193f6199577ddd2f35989d7b193733fe28f23bd258c8bcb85931073740a30",
+      "plugin_size": 1212,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "fix-vvebo-fans.js",
+          "upstream_url": "https://raw.githubusercontent.com/suiyuran/stash/main/scripts/fix-vvebo-fans.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/vvebo/fix-vvebo-fans.js",
+          "sha256": "e3d2d475976574f472b782a4c08e361cb70c555dc3936599eb5bb5c017da09f7",
+          "size": 277
+        },
+        {
+          "filename": "fix-vvebo-user-timeline.js",
+          "upstream_url": "https://raw.githubusercontent.com/suiyuran/stash/main/scripts/fix-vvebo-user-timeline.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/vvebo/fix-vvebo-user-timeline.js",
+          "sha256": "626d2f6f927dd940b728b45c362f4ca6f5c027c57228c62401a3f65f18699144",
+          "size": 1129
+        }
+      ]
+    },
+    "xiaomao-reverse-tools": {
+      "id": "xiaomao-reverse-tools",
+      "name": "XiaoMao 逆向分析工具链（4 合 1）",
+      "category": "debug-tool",
+      "risk_level": "high",
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/adapt/loon/XiaoMaoReverseTools.plugin",
+      "upstream_sha256": "ac77ddd22988b7b370631d012aa10ac9d19f71dc949a5277fb96873df5dd3f70",
+      "upstream_size": 974,
+      "plugin_file": "plugins/xiaomao-reverse-tools.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/xiaomao-reverse-tools.plugin",
+      "plugin_sha256": "f11205571f5d6edd5df1b5c2a69c9acdf193313ffc18ca981d3c8503eeb03bcb",
+      "plugin_size": 1174,
+      "synced_at": "2026-12-30T07:14:37+00:00",
+      "assets": [
+        {
+          "filename": "ad_block.js",
+          "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ad_block.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/ad_block.js",
+          "sha256": "d22470c668d8d4e65463da35456792c9bdf2da917ef5bff1f2b25f671bbefe42",
+          "size": 13359
+        },
+        {
+          "filename": "resp_inspector.js",
+          "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/resp_inspector.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/resp_inspector.js",
+          "sha256": "b4e9c2a3638bccc28a8356b8dc8b185e6d52b5ac4733d5642eb9ba2e2c7edd2b",
+          "size": 13783
+        },
+        {
+          "filename": "sign_lab.js",
+          "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/sign_lab.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/sign_lab.js",
+          "sha256": "8fbb5bbb406d0931288b3438c2ebb61bd519e30e102cbad5db7b3bceebc1ef01",
+          "size": 25759
+        },
+        {
+          "filename": "vip_patch.js",
+          "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/vip_patch.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/vip_patch.js",
+          "sha256": "89ae5a2be69ef6162aaccbc4f71d00e5db1e0e2a4db88597ba3421bc36d0cf48",
+          "size": 16052
+        }
+      ]
+    }
+  }
+}

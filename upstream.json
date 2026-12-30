@@ -1,0 +1,99 @@
+{
+  "repo": "fgh1024/loon-plugins",
+  "branch": "main",
+  "raw_base": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main",
+  "plugins": [
+    {
+      "id": "biliverse-enhanced",
+      "name": "Biliverse: Enhanced",
+      "category": "bilibili",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin",
+      "notes": "Bilibili enhancement & UI customization. Vendors PreferencePanes api.js/home.html instead of tracking releases/latest."
+    },
+    {
+      "id": "bilibili-adblock",
+      "name": "BiliBili: ADBlock",
+      "category": "bilibili",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin",
+      "notes": "Bilibili ad-blocking. Optional SponsorBlock feature sends GET requests with video BV/cid to bsbsb.top when enabled."
+    },
+    {
+      "id": "dualsubs-youtube",
+      "name": "DualSubs: YouTube",
+      "category": "youtube",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.plugin",
+      "notes": "YouTube dual subtitles. Vendors DualSubs/Universal & PreferencePanes scripts; network calls only target chosen translation API."
+    },
+    {
+      "id": "net-lsp-x",
+      "name": "网络信息 𝕏",
+      "category": "utility",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/xream/scripts/main/surge/modules/network-info/net-lsp-x.plugin",
+      "notes": "IP / ASN / entrance-landing inspector. Triggers network-changed queries to public IP services on network switches."
+    },
+    {
+      "id": "vvebo",
+      "name": "VVebo Loon 专用",
+      "category": "weibo",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/androidcn/userscripts/main/VVebo.plugin",
+      "notes": "Fixes VVebo user timeline & fans list. Vendors both scripts from suiyuran/stash (zero outbound requests)."
+    },
+    {
+      "id": "sub-store",
+      "name": "Sub-Store",
+      "category": "utility",
+      "risk_level": "medium",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon.plugin",
+      "notes": "Official upstream (sub-store-org/Sub-Store). Manages proxy subscriptions and optional Gist sync."
+    },
+    {
+      "id": "script-hub",
+      "name": "Script Hub: 重写 & 规则集转换",
+      "category": "utility",
+      "risk_level": "medium",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin",
+      "notes": "Official upstream (Script-Hub-Org/Script-Hub). Dynamically fetches and converts remote scripts on demand."
+    },
+    {
+      "id": "boxjs",
+      "name": "BoxJs",
+      "category": "debug-tool",
+      "risk_level": "high",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.loon.plugin",
+      "warning_comment": "WARNING [HIGH RISK]: Access-Control-Allow-Origin: * and unauthenticated /api/runScript (eval). Keep DISABLED unless actively editing BoxJs settings!",
+      "notes": "Keep disabled by default. Enable temporarily only when accessing boxjs.com/boxjs.net."
+    },
+    {
+      "id": "xiaomao-reverse-tools",
+      "name": "XiaoMao 逆向分析工具链（4 合 1）",
+      "category": "debug-tool",
+      "risk_level": "high",
+      "enabled": true,
+      "source_type": "remote",
+      "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/adapt/loon/XiaoMaoReverseTools.plugin",
+      "warning_comment": "WARNING [HIGH RISK]: Injects MITM hostname = * and inspects all HTTPS request/response bodies. Keep DISABLED unless actively reverse-engineering!",
+      "notes": "Static code is currently clean, but wildcard MITM exposes all HTTPS traffic. Keep disabled by default."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.staging/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.lcf
+*.key
+*.pem
+*.p12
+*.pfx
+.DS_Store

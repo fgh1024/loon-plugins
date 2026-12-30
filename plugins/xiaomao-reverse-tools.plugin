@@ -1,0 +1,14 @@
+# WARNING [HIGH RISK]: Injects MITM hostname = * and inspects all HTTPS request/response bodies. Keep DISABLED unless actively reverse-engineering!
+#!name = XiaoMao 逆向分析工具链（4 合 1）
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-request https?:\/\/ script-path=https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/sign_lab.js, requires-body=true, timeout=10, tag=XiaoMaoReverseTools
+http-response https?:\/\/ script-path=https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/resp_inspector.js, requires-body=true, timeout=10, tag=XiaoMaoReverseTools
+http-response https?:\/\/ script-path=https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/ad_block.js, requires-body=true, timeout=10, tag=XiaoMaoReverseTools
+http-response https?:\/\/ script-path=https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/xiaomao-reverse-tools/vip_patch.js, requires-body=true, timeout=10, tag=XiaoMaoReverseTools
+
+[Mitm]
+hostname = *
