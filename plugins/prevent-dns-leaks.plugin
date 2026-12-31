@@ -1,5 +1,5 @@
 #!name = DNS 防泄露
-#!desc = 将常见 DNS 泄露检测站点分流至代理（纯规则，零脚本，零 MITM）
+#!desc = 将常见 DNS 泄露检测站点分流至代理（纯规则）
 #!author = fgh1024
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
 

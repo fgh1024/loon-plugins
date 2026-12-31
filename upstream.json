@@ -11,7 +11,7 @@
       "enabled": true,
       "source_type": "remote",
       "upstream_url": "https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin",
-      "notes": "Bilibili enhancement & UI customization. Vendors PreferencePanes api.js/home.html instead of tracking releases/latest."
+      "notes": "Bilibili enhancement and UI customization."
     },
     {
       "id": "bilibili-adblock",
@@ -21,7 +21,7 @@
       "enabled": true,
       "source_type": "remote",
       "upstream_url": "https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin",
-      "notes": "Bilibili ad-blocking. Optional SponsorBlock feature sends GET requests with video BV/cid to bsbsb.top when enabled."
+      "notes": "Bilibili ad-blocking. Optional SponsorBlock queries bsbsb.top with video BV/cid when enabled."
     },
     {
       "id": "dualsubs-youtube",
@@ -31,7 +31,7 @@
       "enabled": true,
       "source_type": "remote",
       "upstream_url": "https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.plugin",
-      "notes": "YouTube dual subtitles. Vendors DualSubs/Universal & PreferencePanes scripts; network calls only target chosen translation API."
+      "notes": "YouTube dual subtitles; queries the configured translation API when translating subtitles."
     },
     {
       "id": "youtube-enhance",
@@ -41,7 +41,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/youtube-enhance.plugin",
-      "notes": "Adapted from open-source Maasea/sgmodule. Note: initplayback redirects matched encrypted innertube requests to init-stream.maasea.workers.dev."
+      "notes": "YouTube and YouTube Music ad-blocking and UI enhancements (Maasea/sgmodule). Matched initplayback requests redirect to init-stream.maasea.workers.dev."
     },
     {
       "id": "iringo-weatherkit",
@@ -51,7 +51,7 @@
       "enabled": true,
       "source_type": "remote",
       "upstream_url": "https://github.com/NSRingo/WeatherKit/releases/download/v4.0.0/iRingo.WeatherKit.lpx",
-      "notes": "Official open-source NSRingo/WeatherKit v4.0.0 replacing closed-source AppleWeatherEnhancer.lpx."
+      "notes": "Apple Weather data, air quality, and precipitation enhancements (NSRingo/WeatherKit v4.0.0)."
     },
     {
       "id": "12306-adblock",
@@ -61,7 +61,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/12306-adblock.plugin",
-      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in mgw.js."
+      "notes": "Railway 12306 splash screen and in-app ad-blocking (zirawell/R-Store)."
     },
     {
       "id": "smzdm-adblock",
@@ -71,7 +71,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/smzdm-adblock.plugin",
-      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in smzdm.js."
+      "notes": "SMZDM app ad-blocking (zirawell/R-Store)."
     },
     {
       "id": "jd-adblock",
@@ -81,7 +81,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/jd-adblock.plugin",
-      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in jd.js."
+      "notes": "JD app ad-blocking and update prompt suppression (zirawell/R-Store)."
     },
     {
       "id": "net-lsp-x",
@@ -101,7 +101,7 @@
       "enabled": true,
       "source_type": "remote",
       "upstream_url": "https://raw.githubusercontent.com/YohakuSama/loonkit/274dd172f147727445b15b9cc70a4c01881ad202/release/Network_Diagnostics.plugin",
-      "notes": "SHA-pinned open-source node/network/unlock diagnostics replacing Node_detection_tool.lpx. Zero MITM."
+      "notes": "Node exit, network diagnostics, and streaming unlock checker (YohakuSama/loonkit)."
     },
     {
       "id": "prevent-dns-leaks",
@@ -111,7 +111,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/prevent-dns-leaks.plugin",
-      "notes": "Pure routing rules for DNS leak test sites. Zero scripts, zero MITM."
+      "notes": "Routing rules directing common DNS leak test domains through proxy."
     },
     {
       "id": "google-redirect",
@@ -121,7 +121,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/google-redirect.plugin",
-      "notes": "Pure 302 rewrite from google.cn / g.cn to www.google.com. Zero scripts."
+      "notes": "302 redirect from google.cn and g.cn to www.google.com."
     },
     {
       "id": "vvebo",
@@ -131,7 +131,7 @@
       "enabled": true,
       "source_type": "remote",
       "upstream_url": "https://raw.githubusercontent.com/androidcn/userscripts/main/VVebo.plugin",
-      "notes": "Fixes VVebo user timeline & fans list. Vendors both scripts from suiyuran/stash (zero outbound requests)."
+      "notes": "Fixes VVebo user timeline and follower list display."
     },
     {
       "id": "sub-store",
@@ -141,7 +141,7 @@
       "enabled": true,
       "source_type": "remote",
       "upstream_url": "https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon.plugin",
-      "notes": "Official upstream (sub-store-org/Sub-Store). Manages proxy subscriptions and optional Gist sync."
+      "notes": "Proxy subscription manager with optional Gist sync (sub-store-org/Sub-Store)."
     },
     {
       "id": "script-hub",
@@ -151,7 +151,7 @@
       "enabled": true,
       "source_type": "remote",
       "upstream_url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin",
-      "notes": "Official upstream (Script-Hub-Org/Script-Hub). Contains CORS * and URL-driven eval; keep disabled except when converting scripts."
+      "notes": "Rewrite and ruleset converter (Script-Hub-Org/Script-Hub). Exposes CORS * and URL-driven eval; keep disabled unless actively converting scripts."
     },
     {
       "id": "boxjs",
@@ -173,7 +173,7 @@
       "source_type": "remote",
       "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/adapt/loon/XiaoMaoReverseTools.plugin",
       "warning_comment": "WARNING [HIGH RISK]: Injects MITM hostname = * and inspects all HTTPS request/response bodies. Keep DISABLED unless actively reverse-engineering!",
-      "notes": "Static code is currently clean, but wildcard MITM exposes all HTTPS traffic. Keep disabled by default."
+      "notes": "Reverse-engineering toolkit with wildcard MITM (*). Keep disabled unless actively debugging."
     },
     {
       "id": "amap-adblock",
@@ -183,7 +183,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/amap-adblock.plugin",
-      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in amap.js."
+      "notes": "Amap (Gaode Maps) app ad-blocking (zirawell/R-Store)."
     },
     {
       "id": "meituan-adblock",
@@ -193,7 +193,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/meituan-adblock.plugin",
-      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in meituan.js."
+      "notes": "Meituan app ad-blocking (zirawell/R-Store)."
     },
     {
       "id": "xiaohongshu-adblock",
@@ -203,7 +203,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/xiaohongshu-adblock.plugin",
-      "notes": "Adapted from open-source zirawell/R-Store. Env() boilerplate only; zero $.get/$.post outbound calls."
+      "notes": "Xiaohongshu app ad-blocking (zirawell/R-Store)."
     },
     {
       "id": "weibo-adblock",
@@ -213,7 +213,7 @@
       "enabled": true,
       "source_type": "local",
       "local_path": "local/weibo-adblock.plugin",
-      "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in weibo.js."
+      "notes": "Weibo app ad-blocking (zirawell/R-Store)."
     },
     {
       "id": "bingshan-scatter",

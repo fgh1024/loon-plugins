@@ -1,6 +1,6 @@
 # Loon Plugins Security Audit Report
 
-- **Generated at (UTC):** `2026-12-31T04:29:16+00:00`
+- **Generated at (UTC):** `2026-12-31T07:43:39+00:00`
 - **Plugins audited:** 22
 - **Unrewritten upstream script/mock URLs:** 0
 - **Potential secret leaks:** 0
@@ -36,7 +36,7 @@
 
 ### `12306-adblock` — 12306 去广告
 - **Risk level:** `low`
-- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in mgw.js.
+- **Notes:** Railway 12306 splash screen and in-app ad-blocking (zirawell/R-Store).
 - **MITM hosts (1):** `mobile.12306.cn`
 - **Referenced script/mock URLs:** 1 (unrewritten: 0)
 - **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
@@ -47,7 +47,7 @@
 
 ### `amap-adblock` — 高德地图去广告
 - **Risk level:** `low`
-- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in amap.js.
+- **Notes:** Amap (Gaode Maps) app ad-blocking (zirawell/R-Store).
 - **MITM hosts (4):** `amap-aos-info-nogw.amap.com`, `m*.amap.com`, `oss.amap.com`, `sns.amap.com`
 - **Referenced script/mock URLs:** 14 (unrewritten: 0)
 - **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
@@ -58,7 +58,7 @@
 
 ### `bilibili-adblock` — BiliBili: ADBlock
 - **Risk level:** `low`
-- **Notes:** Bilibili ad-blocking. Optional SponsorBlock feature sends GET requests with video BV/cid to bsbsb.top when enabled.
+- **Notes:** Bilibili ad-blocking. Optional SponsorBlock queries bsbsb.top with video BV/cid when enabled.
 - **MITM hosts (13):** `biliverse.github.io`, `manga.bilibili.com`, `api.live.bilibili.com`, `api.vc.bilibili.com`, `app.bilibili.com`, `app.biliapi.net`, `app.biliapi.com`, `api.bilibili.com`, `api.biliapi.net`, `grpc.biliapi.net`, `cm.bilibili.com`, `adtrack.qianwen.com`, `tkio-redirect.solar-engine.com`
 - **Referenced script/mock URLs:** 16 (unrewritten: 0)
 - **Distinct URL domains in assets (2):** `bsbsb.top`, `github.com`
@@ -71,7 +71,7 @@
 
 ### `biliverse-enhanced` — Biliverse: Enhanced
 - **Risk level:** `low`
-- **Notes:** Bilibili enhancement & UI customization. Vendors PreferencePanes api.js/home.html instead of tracking releases/latest.
+- **Notes:** Bilibili enhancement and UI customization.
 - **MITM hosts (4):** `biliverse.github.io`, `app.bilibili.com`, `app.biliapi.net`, `grpc.biliapi.net`
 - **Referenced script/mock URLs:** 12 (unrewritten: 0)
 - **Distinct URL domains in assets (18):** `app.bilibili.com`, `biliverse.github.io`, `developer.mozilla.org`, `github.com`, `i0.hdslb.com`, `live.bilibili.com`, `lodash.com`, `love.bilibili.com`, `m.bilibili.com`, `mall.bilibili.com`, `member.bilibili.com`, `music.bilibili.com`, `preference-panes.invalid`, `s1.hdslb.com`, `www.bilibili.com`, `www.example.com`, `www.ietf.org`, `www.lodashjs.com`
@@ -112,7 +112,7 @@
 
 ### `dualsubs-youtube` — DualSubs: YouTube
 - **Risk level:** `low`
-- **Notes:** YouTube dual subtitles. Vendors DualSubs/Universal & PreferencePanes scripts; network calls only target chosen translation API.
+- **Notes:** YouTube dual subtitles; queries the configured translation API when translating subtitles.
 - **MITM hosts (8):** `dualsubs.github.io`, `www.youtube.com`, `m.youtube.com`, `tv.youtube.com`, `music.youtube.com`, `youtubei.googleapis.com`, `-redirector*.googlevideo.com`, `*.googlevideo.com`
 - **Referenced script/mock URLs:** 14 (unrewritten: 0)
 - **Distinct URL domains in assets (19):** `DualSubs.github.io`, `api-free.deepl.com`, `api.cognitive.microsofttranslator.com`, `api.cognitive.microsofttranslator.us`, `api.deepl.com`, `api.translator.azure.cn`, `clients5.google.com`, `developer.mozilla.org`, `fanyi-api.baidu.com`, `github.com`, `lodash.com`, `openapi.youdao.com`, `translate.google.com`, `translate.googleapis.com`, `translation.googleapis.com`, `www.example.com`, `www.ietf.org`, `www.lodashjs.com`, `www.youtube.com`
@@ -129,14 +129,14 @@
 
 ### `google-redirect` — Google 搜索重定向
 - **Risk level:** `low`
-- **Notes:** Pure 302 rewrite from google.cn / g.cn to www.google.com. Zero scripts.
+- **Notes:** 302 redirect from google.cn and g.cn to www.google.com.
 - **MITM hosts (2):** `www.google.cn`, `www.g.cn`
 - **Referenced script/mock URLs:** 0 (unrewritten: 0)
 - **Distinct URL domains in assets (0):** none
 
 ### `iringo-weatherkit` — iRingo: WeatherKit
 - **Risk level:** `low`
-- **Notes:** Official open-source NSRingo/WeatherKit v4.0.0 replacing closed-source AppleWeatherEnhancer.lpx.
+- **Notes:** Apple Weather data, air quality, and precipitation enhancements (NSRingo/WeatherKit v4.0.0).
 - **MITM hosts (1):** `weatherkit.apple.com`
 - **Referenced script/mock URLs:** 6 (unrewritten: 0)
 - **Distinct URL domains in assets (12):** `api.caiyunapp.com`, `api.waqi.info`, `api2.waqi.info`, `caiyunapp.com`, `developer.qweather.com`, `raw.githubusercontent.com`, `singer.caiyunhub.com`, `waqi.info`, `weatherkit.apple.com`, `www.12379.cn`, `www.caiyunapp.com`, `www.qweather.com`
@@ -149,7 +149,7 @@
 
 ### `jd-adblock` — 京东去广告
 - **Risk level:** `low`
-- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in jd.js.
+- **Notes:** JD app ad-blocking and update prompt suppression (zirawell/R-Store).
 - **MITM hosts (7):** `api.m.jd.com`, `*.jddebug.com`, `bdsp-x.jd.com`, `dsp-x.jd.com`, `storage.360buyimg.com`, `img*.360buyimg.com`, `storage.jd.com`
 - **Referenced script/mock URLs:** 1 (unrewritten: 0)
 - **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
@@ -160,7 +160,7 @@
 
 ### `loonkit-diagnostics` — LoonKit · 网络辅助
 - **Risk level:** `low`
-- **Notes:** SHA-pinned open-source node/network/unlock diagnostics replacing Node_detection_tool.lpx. Zero MITM.
+- **Notes:** Node exit, network diagnostics, and streaming unlock checker (YohakuSama/loonkit).
 - **MITM hosts (0):** none
 - **Referenced script/mock URLs:** 3 (unrewritten: 0)
 - **Distinct URL domains in assets (12):** `chatgpt.com`, `disney.api.edge.bamgrid.com`, `github.com`, `ios.chat.openai.com`, `ipconfig.is`, `startup.core.indazn.com`, `us1-prod-direct.discoveryplus.com`, `wifi.vivo.com.cn`, `www.gstatic.com`, `www.netflix.com`, `www.paramountplus.com`, `www.youtube.com`
@@ -173,7 +173,7 @@
 
 ### `meituan-adblock` — 美团去广告
 - **Risk level:** `low`
-- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in meituan.js.
+- **Notes:** Meituan app ad-blocking (zirawell/R-Store).
 - **MITM hosts (9):** `apimobile.meituan.com`, `img.meituan.net`, `p*.meituan.net`, `www.meituan.com`, `s3plus.meituan.net`, `w.meituan.net`, `flowplus.meituan.net`, `portal-portm.meituan.com`, `sqt.meituan.com`
 - **Referenced script/mock URLs:** 1 (unrewritten: 0)
 - **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
@@ -196,14 +196,14 @@
 
 ### `prevent-dns-leaks` — DNS 防泄露
 - **Risk level:** `low`
-- **Notes:** Pure routing rules for DNS leak test sites. Zero scripts, zero MITM.
+- **Notes:** Routing rules directing common DNS leak test domains through proxy.
 - **MITM hosts (0):** none
 - **Referenced script/mock URLs:** 0 (unrewritten: 0)
 - **Distinct URL domains in assets (0):** none
 
 ### `script-hub` — Script Hub: 重写 & 规则集转换
 - **Risk level:** `medium`
-- **Notes:** Official upstream (Script-Hub-Org/Script-Hub). Contains CORS * and URL-driven eval; keep disabled except when converting scripts.
+- **Notes:** Rewrite and ruleset converter (Script-Hub-Org/Script-Hub). Exposes CORS * and URL-driven eval; keep disabled unless actively converting scripts.
 - **MITM hosts (2):** `script.hub`, `*.script.hub`
 - **Referenced script/mock URLs:** 4 (unrewritten: 0)
 - **Distinct URL domains in assets (14):** `api.boxjs.app`, `cdn.jsdelivr.net`, `cli.vuejs.org`, `github.com`, `local.text`, `mdn.io`, `new-issue.vuejs.org`, `quantumult.app`, `raw.githubusercontent.com`, `script.hub`, `t.me`, `unpkg.com`, `www.nsloon.com`, `www.w3.org`
@@ -218,7 +218,7 @@
 
 ### `smzdm-adblock` — 什么值得买去广告
 - **Risk level:** `low`
-- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in smzdm.js.
+- **Notes:** SMZDM app ad-blocking (zirawell/R-Store).
 - **MITM hosts (9):** `haojia.m.smzdm.com`, `user-api.smzdm.com`, `app-api.smzdm.com`, `haojia-api.smzdm.com`, `homepage-api.smzdm.com`, `article-api.smzdm.com`, `qianbao.smzdm.com`, `s-api.smzdm.com`, `post.m.smzdm.com`
 - **Referenced script/mock URLs:** 9 (unrewritten: 0)
 - **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
@@ -229,7 +229,7 @@
 
 ### `sub-store` — Sub-Store
 - **Risk level:** `medium`
-- **Notes:** Official upstream (sub-store-org/Sub-Store). Manages proxy subscriptions and optional Gist sync.
+- **Notes:** Proxy subscription manager with optional Gist sync (sub-store-org/Sub-Store).
 - **MITM hosts (1):** `sub.store`
 - **Referenced script/mock URLs:** 3 (unrewritten: 0)
 - **Distinct URL domains in assets (27):** `1.0.0.1`, `119.28.28.28`, `223.6.6.6`, `8.8.4.4`, `a.com`, `api.github.com`, `cdn3.iconfinder.com`, `code.google.com`, `crypto-js.googlecode.com`, `dns.alidns.com`, `doh-pure.onedns.net`, `doh.pub`, `feross.org`, `getsurfboard.com`, `github.com`, `gitlab.com`, `ip-api.com`, `lodash.com`, `npms.io`, `openjsf.org`, `peggyjs.org`, `sub-store.vercel.app`, `sub.xream.eu.org`, `substore.stash`, `telegram.me` (+2 more)
@@ -243,7 +243,7 @@
 
 ### `vvebo` — VVebo Loon 专用
 - **Risk level:** `low`
-- **Notes:** Fixes VVebo user timeline & fans list. Vendors both scripts from suiyuran/stash (zero outbound requests).
+- **Notes:** Fixes VVebo user timeline and follower list display.
 - **MITM hosts (1):** `api.weibo.cn`
 - **Referenced script/mock URLs:** 4 (unrewritten: 0)
 - **Distinct URL domains in assets (0):** none
@@ -255,7 +255,7 @@
 
 ### `weibo-adblock` — 微博去广告
 - **Risk level:** `low`
-- **Notes:** Adapted from open-source zirawell/R-Store. Zero outbound network calls in weibo.js.
+- **Notes:** Weibo app ad-blocking (zirawell/R-Store).
 - **MITM hosts (2):** `*.weibo.cn`, `*.weibo.com`
 - **Referenced script/mock URLs:** 19 (unrewritten: 0)
 - **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
@@ -266,7 +266,7 @@
 
 ### `xiaohongshu-adblock` — 小红书去广告
 - **Risk level:** `low`
-- **Notes:** Adapted from open-source zirawell/R-Store. Env() boilerplate only; zero $.get/$.post outbound calls.
+- **Notes:** Xiaohongshu app ad-blocking (zirawell/R-Store).
 - **MITM hosts (5):** `mediacloud.xiaohongshu.com`, `edith.xiaohongshu.com`, `www.xiaohongshu.com`, `rec.xiaohongshu.com`, `ci.xiaohongshu.com`
 - **Referenced script/mock URLs:** 11 (unrewritten: 0)
 - **Distinct URL domains in assets (1):** `raw.githubusercontent.com`
@@ -277,7 +277,7 @@
 
 ### `xiaomao-reverse-tools` — XiaoMao 逆向分析工具链（4 合 1）
 - **Risk level:** `high`
-- **Notes:** Static code is currently clean, but wildcard MITM exposes all HTTPS traffic. Keep disabled by default.
+- **Notes:** Reverse-engineering toolkit with wildcard MITM (*). Keep disabled unless actively debugging.
 - **MITM hosts (1):** `*`
 - **Referenced script/mock URLs:** 4 (unrewritten: 0)
 - **Distinct URL domains in assets (2):** `github.com`, `raw.githubusercontent.com`
@@ -292,7 +292,7 @@
 
 ### `youtube-enhance` — YouTube Enhance
 - **Risk level:** `low`
-- **Notes:** Adapted from open-source Maasea/sgmodule. Note: initplayback redirects matched encrypted innertube requests to init-stream.maasea.workers.dev.
+- **Notes:** YouTube and YouTube Music ad-blocking and UI enhancements (Maasea/sgmodule). Matched initplayback requests redirect to init-stream.maasea.workers.dev.
 - **MITM hosts (2):** `*.googlevideo.com`, `youtubei.googleapis.com`
 - **Referenced script/mock URLs:** 3 (unrewritten: 0)
 - **Distinct URL domains in assets (2):** `github.com`, `init-stream.maasea.workers.dev`

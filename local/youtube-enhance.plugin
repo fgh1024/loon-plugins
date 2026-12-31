@@ -1,5 +1,5 @@
 #!name = YouTube Enhance
-#!desc = YouTube & YouTube Music 去广告与界面增强（基于开源 Maasea/sgmodule 适配）。注：initplayback 逻辑会在特定条件下重定向至 init-stream.maasea.workers.dev。
+#!desc = YouTube 与 YouTube Music 去广告及界面增强（特定 initplayback 请求会重定向至 init-stream.maasea.workers.dev）
 #!author = Maasea
 #!homepage = https://github.com/Maasea/sgmodule
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png

@@ -1,5 +1,5 @@
 #!name = 什么值得买去广告
-#!desc = 什么值得买 App 去广告（基于开源 zirawell/R-Store 适配，脚本零网络请求）
+#!desc = 什么值得买 App 去广告
 #!author = zirawell
 #!homepage = https://github.com/zirawell/R-Store
 #!icon = https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/smzdm.png
