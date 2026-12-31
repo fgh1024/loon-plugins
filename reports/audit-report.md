@@ -1,7 +1,7 @@
 # Loon Plugins Security Audit Report
 
-- **Generated at (UTC):** `2026-12-31T07:43:39+00:00`
-- **Plugins audited:** 22
+- **Generated at (UTC):** `2026-12-31T08:59:47+00:00`
+- **Plugins audited:** 23
 - **Unrewritten upstream script/mock URLs:** 0
 - **Potential secret leaks:** 0
 
@@ -10,6 +10,7 @@
 | Plugin ID | Risk | Assets | Size | Net Matches | Dynamic Exec | Storage | CORS `*` | MITM Hosts | Flags |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :---: | :--- | :--- |
 | `12306-adblock` | `low` | 1 | 4,535 B | 0 | 0 | 0 | no | `mobile.12306.cn` | OK |
+| `aliyun-drive-checkin` | `medium` | 2 | 33,245 B | 12 | 0 | 8 | no | `member.aliyundrive.com`, `auth.alipan.com`, `aliyundrive.alipan.com`, `auth.aliyundrive.com` | OK |
 | `amap-adblock` | `low` | 1 | 21,690 B | 0 | 0 | 0 | no | `amap-aos-info-nogw.amap.com`, `m*.amap.com`, `oss.amap.com`, `sns.amap.com` | OK |
 | `bilibili-adblock` | `low` | 3 | 1,312,261 B | 3 | 0 | 16 | no | `biliverse.github.io`, `manga.bilibili.com`, `api.live.bilibili.com`, `api.vc.bilibili.com` (+9) | OK |
 | `biliverse-enhanced` | `low` | 8 | 507,923 B | 4 | 0 | 27 | no | `biliverse.github.io`, `app.bilibili.com`, `app.biliapi.net`, `grpc.biliapi.net` | OK |
@@ -44,6 +45,18 @@
 | Asset | Size | Net | Exec | Store | CORS `*` |
 | :--- | ---: | ---: | ---: | ---: | :---: |
 | `mgw.js` | 4,535 B | 0 | 0 | 0 | no |
+
+### `aliyun-drive-checkin` — 阿里云盘签到+奖励领取
+- **Risk level:** `medium`
+- **Notes:** Aliyun Drive daily check-in and reward claim (XiaoMao + zqzess scripts). Captures the Aliyun Drive request headers/refresh token and stores them locally in Loon persistent store; outbound requests only target auth.aliyundrive.com and member.aliyundrive.com.
+- **MITM hosts (4):** `member.aliyundrive.com`, `auth.alipan.com`, `aliyundrive.alipan.com`, `auth.aliyundrive.com`
+- **Referenced script/mock URLs:** 3 (unrewritten: 0)
+- **Distinct URL domains in assets (7):** `aliyundrive.com`, `auth.aliyundrive.com`, `github.com`, `member.aliyundrive.com`, `pages.aliyundrive.com`, `raw.githubusercontent.com`, `t.me`
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `XiaoMaoALiSignReward.js` | 13,189 B | 7 | 0 | 4 | no |
+| `aDriveCheckIn.js` | 20,056 B | 5 | 0 | 4 | no |
 
 ### `amap-adblock` — 高德地图去广告
 - **Risk level:** `low`

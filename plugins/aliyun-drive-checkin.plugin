@@ -1,0 +1,12 @@
+#!name = 阿里云盘签到+奖励领取
+#!desc = 阿里云盘签到与奖励领取（修正 cron 引号语法、token 抓取域名与 MITM 主机）
+#!author = XiaoMao / zqzess
+#!homepage = https://github.com/xiaomaoJT/QxScript
+
+[Script]
+http-request https:\/\/member\.aliyundrive\.com\/v1\/activity\/sign_in_reward script-path=https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/aliyun-drive-checkin/XiaoMaoALiSignReward.js, requires-body=true, timeout=10, tag=AliSignRewardHook
+http-request ^https:\/\/(auth|aliyundrive)\.(aliyundrive|alipan)\.com\/v2\/account\/token script-path=https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/aliyun-drive-checkin/aDriveCheckIn.js, requires-body=true, timeout=10, tag=AliTokenHook
+cron "0 8 * * *" script-path=https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/aliyun-drive-checkin/aDriveCheckIn.js, timeout=300, tag=AliSignDaily
+
+[MITM]
+hostname = member.aliyundrive.com, auth.alipan.com, aliyundrive.alipan.com, auth.aliyundrive.com

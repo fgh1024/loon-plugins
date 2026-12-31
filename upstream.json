@@ -224,6 +224,16 @@
       "source_type": "local",
       "local_path": "local/bingshan-scatter.plugin",
       "notes": "Read-only http-response hook on www.bingshanai.com transaction_scatter_data; posts a local notification with the matched transaction's unit/total price. No outbound requests, does not alter response body."
+    },
+    {
+      "id": "aliyun-drive-checkin",
+      "name": "阿里云盘签到+奖励领取",
+      "category": "utilities",
+      "risk_level": "medium",
+      "enabled": true,
+      "source_type": "local",
+      "local_path": "local/aliyun-drive-checkin.plugin",
+      "notes": "Aliyun Drive daily check-in and reward claim (XiaoMao + zqzess scripts). Captures the Aliyun Drive request headers/refresh token and stores them locally in Loon persistent store; outbound requests only target auth.aliyundrive.com and member.aliyundrive.com."
     }
   ]
 }

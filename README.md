@@ -1,6 +1,6 @@
 # loon-plugins
 
-自托管的 Loon 插件镜像仓库（共 **22 个**插件），将所有引用的脚本与资源文件完整托管在本仓库，避免上游静默变更。
+自托管的 Loon 插件镜像仓库（共 **23 个**插件），将所有引用的脚本与资源文件完整托管在本仓库，避免上游静默变更。
 
 **仓库机制：**
 1. **固定版本托管**：每个 `.plugin` 引用的脚本与静态资源（`.js` / `.mjs` / `.html` / `.json` / `.css`）均完整同步至 `assets/<plugin-id>/`，并将插件内的 `script-path=`、`script()`、`mock_file()` 改写为指向本仓库。
@@ -28,6 +28,7 @@
 | 小红书去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/xiaohongshu-adblock.plugin` | 小红书 App 去广告 |
 | 微博去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/weibo-adblock.plugin` | 微博 App 去广告 |
 | 冰山查成交 · 真实成交价 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/bingshan-scatter.plugin` | 只读响应弹出当前房源真实成交单价/总价通知，零外部请求、不改写 body |
+| 阿里云盘签到+奖励领取 | `medium` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/aliyun-drive-checkin.plugin` | 捕获并保存阿里云盘请求凭证（本地存储）；仅向 `auth.aliyundrive.com` / `member.aliyundrive.com` 发请求，含 08:00 定时任务 |
 | 网络信息 𝕏 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/net-lsp-x.plugin` | IP / ASN / 入口落地信息检测，切网时自动查询 |
 | LoonKit · 网络辅助 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/loonkit-diagnostics.plugin` | 节点出口、网络检测与流媒体解锁检测 |
 | DNS 防泄露 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/prevent-dns-leaks.plugin` | 将常见 DNS 泄露检测站点分流至代理 |

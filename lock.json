@@ -1,7 +1,7 @@
 {
   "repo": "fgh1024/loon-plugins",
   "branch": "main",
-  "updated_at": "2026-12-31T07:43:35+00:00",
+  "updated_at": "2026-12-31T08:59:37+00:00",
   "plugins": {
     "12306-adblock": {
       "id": "12306-adblock",
@@ -24,6 +24,37 @@
           "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/12306-adblock/mgw.js",
           "sha256": "f243228a5973a6d9ddbc56f13c7a63765c066386b23ec2d5304c4bdfefeea6f7",
           "size": 4535
+        }
+      ]
+    },
+    "aliyun-drive-checkin": {
+      "id": "aliyun-drive-checkin",
+      "name": "阿里云盘签到+奖励领取",
+      "category": "utilities",
+      "risk_level": "medium",
+      "source_type": "local",
+      "upstream_url": "local/aliyun-drive-checkin.plugin",
+      "upstream_sha256": "78e6863eba26e53f6e759b3ba24de8c01e7b9af0dc7476a1585d31bca4b2b732",
+      "upstream_size": 1013,
+      "plugin_file": "plugins/aliyun-drive-checkin.plugin",
+      "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/aliyun-drive-checkin.plugin",
+      "plugin_sha256": "7fb5c20e32beb645714486e147ea6c0b1cbd9cf4ec1e1f8b5f4c91ad40778564",
+      "plugin_size": 1023,
+      "synced_at": "2026-12-31T08:59:37+00:00",
+      "assets": [
+        {
+          "filename": "XiaoMaoALiSignReward.js",
+          "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoALiSignReward.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/aliyun-drive-checkin/XiaoMaoALiSignReward.js",
+          "sha256": "d569491b2643543a9c8ca55e8a29f362b0e9bc539a570a3cd925fc563bb7865d",
+          "size": 13189
+        },
+        {
+          "filename": "aDriveCheckIn.js",
+          "upstream_url": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/aDriveCheckIn/aDriveCheckIn.js",
+          "self_hosted_url": "https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/aliyun-drive-checkin/aDriveCheckIn.js",
+          "sha256": "7a6ae4d521c04e5973380f887a5b5b8cb6db41d16826032e5d2f6a51ecfbf33e",
+          "size": 20056
         }
       ]
     },
