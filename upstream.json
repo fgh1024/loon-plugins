@@ -214,6 +214,16 @@
       "source_type": "local",
       "local_path": "local/weibo-adblock.plugin",
       "notes": "Adapted from open-source zirawell/R-Store. Zero outbound network calls in weibo.js."
+    },
+    {
+      "id": "bingshan-scatter",
+      "name": "冰山查成交 · 真实成交价",
+      "category": "utilities",
+      "risk_level": "low",
+      "enabled": true,
+      "source_type": "local",
+      "local_path": "local/bingshan-scatter.plugin",
+      "notes": "Read-only http-response hook on www.bingshanai.com transaction_scatter_data; posts a local notification with the matched transaction's unit/total price. No outbound requests, does not alter response body."
     }
   ]
 }

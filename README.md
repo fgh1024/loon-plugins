@@ -1,6 +1,6 @@
 # loon-plugins
 
-自托管并经过安全审计的 Loon 插件镜像仓库（共 **21 个**插件，全面替代闭源加密的 `kelee.one` 插件）。
+自托管并经过安全审计的 Loon 插件镜像仓库（共 **22 个**插件，全面替代闭源加密的 `kelee.one` 插件）。
 
 **核心安全原则：**
 1. **零上游热更新**：每个 `.plugin` 引用的全部脚本（`.js` / `.mjs` / `.html` / `.json` / `.css`）均已完整同步至本仓库 `assets/<plugin-id>/`，并将 `script-path=`、`script()`、`mock_file()` 全部改写指向本仓库。
@@ -27,6 +27,7 @@
 | 美团去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/meituan-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`meituan.js` 零外联） |
 | 小红书去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/xiaohongshu-adblock.plugin` | 开源 `zirawell/R-Store` 适配（无外传） |
 | 微博去广告 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/weibo-adblock.plugin` | 开源 `zirawell/R-Store` 适配（`weibo.js` 零外联） |
+| 冰山查成交 · 真实成交价 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/bingshan-scatter.plugin` | 只读响应弹出当前房源真实成交单价/总价通知，零外部请求、不改写 body |
 | 网络信息 𝕏 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/net-lsp-x.plugin` | IP / ASN / 入口落地检测，切网时触发公开 IP 查询 |
 | LoonKit · 网络辅助 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/loonkit-diagnostics.plugin` | 开源 `YohakuSama/loonkit` 锁定 SHA 诊断插件，零 MITM |
 | DNS 防泄露 | `low` | `https://raw.githubusercontent.com/fgh1024/loon-plugins/main/plugins/prevent-dns-leaks.plugin` | 纯规则分流 DNS 泄露检测站，零脚本零 MITM |

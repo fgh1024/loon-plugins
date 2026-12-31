@@ -1,0 +1,10 @@
+#!name = 冰山查成交 · 真实成交价
+#!desc = 截获冰山查成交小程序 transaction_scatter_data 响应，弹出当前房源的成交单价与总价通知（只读响应，不改写 body，无外部请求）
+#!author = zzy
+#!homepage = https://github.com/fgh1024/loon-plugins
+
+[Script]
+http-response ^https:\/\/www\.bingshanai\.com\/api\/transaction_scatter_data script-path=https://raw.githubusercontent.com/fgh1024/loon-plugins/main/assets/bingshan-scatter/bsv3.js, requires-body=true, timeout=30, tag=冰山真实成交价
+
+[MITM]
+hostname = www.bingshanai.com

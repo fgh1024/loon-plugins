@@ -1,7 +1,7 @@
 # Loon Plugins Security Audit Report
 
-- **Generated at (UTC):** `2026-12-30T08:19:46+00:00`
-- **Plugins audited:** 21
+- **Generated at (UTC):** `2026-12-31T04:29:16+00:00`
+- **Plugins audited:** 22
 - **Unrewritten upstream script/mock URLs:** 0
 - **Potential secret leaks:** 0
 
@@ -13,6 +13,7 @@
 | `amap-adblock` | `low` | 1 | 21,690 B | 0 | 0 | 0 | no | `amap-aos-info-nogw.amap.com`, `m*.amap.com`, `oss.amap.com`, `sns.amap.com` | OK |
 | `bilibili-adblock` | `low` | 3 | 1,312,261 B | 3 | 0 | 16 | no | `biliverse.github.io`, `manga.bilibili.com`, `api.live.bilibili.com`, `api.vc.bilibili.com` (+9) | OK |
 | `biliverse-enhanced` | `low` | 8 | 507,923 B | 4 | 0 | 27 | no | `biliverse.github.io`, `app.bilibili.com`, `app.biliapi.net`, `grpc.biliapi.net` | OK |
+| `bingshan-scatter` | `low` | 1 | 2,030 B | 0 | 0 | 2 | no | `www.bingshanai.com` | OK |
 | `boxjs` | `high` | 1 | 114,244 B | 4 | 1 | 4 | YES | `boxjs.com`, `boxjs.net`, `*.boxjs.com`, `*.boxjs.net` | HIGH: `Access-Control-Allow-Origin: *` + eval/storage; WARN: dynamic exec (1 match(es)) |
 | `dualsubs-youtube` | `low` | 6 | 403,480 B | 9 | 0 | 43 | no | `dualsubs.github.io`, `www.youtube.com`, `m.youtube.com`, `tv.youtube.com` (+4) | WARN: invisible chars (U+200B) |
 | `google-redirect` | `low` | 0 | 0 B | 0 | 0 | 0 | no | `www.google.cn`, `www.g.cn` | OK |
@@ -85,6 +86,17 @@
 | `request.bundle.js` | 149,812 B | 0 | 0 | 8 | no |
 | `response.bundle.js` | 165,562 B | 0 | 0 | 8 | no |
 | `theme.css` | 1,584 B | 0 | 0 | 0 | no |
+
+### `bingshan-scatter` — 冰山查成交 · 真实成交价
+- **Risk level:** `low`
+- **Notes:** Read-only http-response hook on www.bingshanai.com transaction_scatter_data; posts a local notification with the matched transaction's unit/total price. No outbound requests, does not alter response body.
+- **MITM hosts (1):** `www.bingshanai.com`
+- **Referenced script/mock URLs:** 1 (unrewritten: 0)
+- **Distinct URL domains in assets (0):** none
+
+| Asset | Size | Net | Exec | Store | CORS `*` |
+| :--- | ---: | ---: | ---: | ---: | :---: |
+| `bsv3.js` | 2,030 B | 0 | 0 | 2 | no |
 
 ### `boxjs` — BoxJs
 - **Risk level:** `high`
